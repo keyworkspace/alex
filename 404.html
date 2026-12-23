@@ -5,9 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>404 · Alex Workspace</title>
 <meta name="description" content="Página no encontrada." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236B2D8E'/%3E%3Ctext x='50' y='52' font-family='Inter, sans-serif' font-size='62' font-weight='800' fill='%23FFD23F' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
-<script src="layout.js"></script>
+<script src="layout.js?v=7"></script>
+<style>
+  .univo-pill {
+    display: inline-block;
+    padding: 0.08em 0.36em 0.14em;
+    margin: 0 0.06em;
+    border-radius: 0.28em;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.05;
+    vertical-align: baseline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .univo-pill--white { background: #FFFFFF; color: #06315D; box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16); }
+  .univo-pill--navy  { background: #06315D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18); }
+  .univo-pill--aqua  { background: #0D9B9A; color: #FFFFFF; box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22); }
+  .univo-pill--gold  { background: #F6B715; color: #06315D; box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22); }
+</style>
 </head>
 <body>
 
@@ -15,7 +33,7 @@
   <div class="loader__inner">
     <svg class="loader__mark" viewBox="0 0 48 48" fill="none">
       <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.6"/>
-      <text x="24" y="31" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+      <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
     </svg>
     <div class="loader__bar"><div class="loader__bar-fill"></div></div>
   </div>
@@ -30,7 +48,7 @@
       <div class="page-hero__inner page-hero__inner--deep reveal">
         <div class="page-hero__content">
           <span class="page-hero__tag">Error 404</span>
-          <h1 class="page-hero__title">Esta página no <em>existe</em></h1>
+          <h1 class="page-hero__title">Esta página no <span class="univo-pill univo-pill--gold">existe</span></h1>
           <p class="page-hero__lead">
             Tal vez la moví, tal vez nunca estuvo aquí. Puedes volver al inicio o revisar alguna de las secciones.
           </p>
@@ -55,7 +73,7 @@
 
   <section class="dif-section" style="padding-top:2rem;">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Quizá <span class="circled">buscabas</span></h2>
+      <h2 class="dif-title">Quizá <span class="univo-pill univo-pill--navy">buscabas</span></h2>
     </header>
 
     <div class="dif-grid">
