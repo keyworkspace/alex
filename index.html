@@ -4,10 +4,62 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Alex Workspace</title>
-<meta name="description" content="Alex Workspace. Espacio personal entre las personas, las organizaciones y las ideas." />
+<meta name="description" content="Alex Workspace. Espacio personal de Alexander Hernández, estudiante de Psicología." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
 <script src="layout.js"></script>
+<style>
+  /* Ajustes locales @univo para index.html */
+  .hero__badge-phrase {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.34rem 0.9rem;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #06315D;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(0.95rem, 1.45vw, 1.18rem);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    box-shadow: 0 8px 24px rgba(4, 34, 64, 0.22);
+    margin-bottom: 1.35rem;
+  }
+
+  .univo-pill-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.16rem 0.62rem;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #06315D;
+    font-style: normal;
+    font-weight: 700;
+    box-shadow: 0 4px 14px rgba(6, 49, 93, 0.12);
+    vertical-align: baseline;
+  }
+
+  .univo-pill-tag--navy {
+    background: #06315D;
+    color: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(4, 34, 64, 0.18);
+  }
+
+  .hero__ribbon-wrap {
+    position: relative;
+    max-width: var(--max);
+    margin: -1.1rem auto 0;
+    padding: 0 var(--gutter);
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .hero__ribbon-svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+</style>
 </head>
 <body>
 
@@ -26,14 +78,6 @@
 <main>
 
   <div class="hero">
-    <!-- Ondas características estilo @univo -->
-    <svg class="hero__waves" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;">
-      <path d="M-80,460 C240,360 420,510 760,390 C1080,275 1240,360 1520,250" fill="none" stroke="#0D9B9A" stroke-width="3" stroke-opacity="0.42" stroke-linecap="round"/>
-      <path d="M-80,490 C260,390 460,540 800,420 C1120,305 1260,385 1520,285" fill="none" stroke="#00C7C2" stroke-width="1.8" stroke-opacity="0.26" stroke-linecap="round"/>
-      <path d="M760,-40 C980,140 1220,40 1520,180" fill="none" stroke="#F6B715" stroke-width="2.2" stroke-opacity="0.28" stroke-linecap="round"/>
-      <path d="M840,-40 C1050,115 1260,20 1520,145" fill="none" stroke="#0D9B9A" stroke-width="1.6" stroke-opacity="0.22" stroke-linecap="round"/>
-    </svg>
-
     <div class="hero__inner">
       <div class="hero__spread">
 
@@ -105,9 +149,9 @@
         <div class="hero__content">
           <span class="hero__tag">Espacio personal</span>
           <h1 class="hero__title">Alexander <em>Hernández</em></h1>
-          <p class="signature hero__signature">El estudio es el camino a la verdad.</p>
+          <p class="hero__badge-phrase">El estudio es el camino a la verdad</p>
           <p class="hero__lead">
-            Estudiante de Psicología.
+            Estudiante de Psicología. Enfoque en conducta humana, desarrollo organizacional y aprendizaje continuo.
           </p>
           <div class="hero__actions">
             <a class="cta-circle" href="sobre-mi.html" aria-label="Conocerme">
@@ -126,16 +170,29 @@
     </div>
   </div>
 
-  <div class="rblock" style="margin-top:1.25rem;">
+  <!-- Onda agua con lazo característico estilo UNIVO Store -->
+  <div class="hero__ribbon-wrap" aria-hidden="true">
+    <svg class="hero__ribbon-svg" viewBox="0 0 1280 120" fill="none">
+      <path
+        d="M -20 82 C 180 76, 310 105, 455 86 C 535 76, 560 12, 505 12 C 455 12, 465 92, 565 94 C 740 98, 980 54, 1300 72"
+        stroke="#0D9B9A"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  </div>
+
+  <div class="rblock" style="margin-top:0.25rem;">
     <div class="rblock__inner rblock--lightblue reveal">
       <div class="rblock__grid">
         <div>
-          <h2 class="rblock__title">Quién <em>soy</em></h2>
+          <h2 class="rblock__title">Quién <span class="univo-pill-tag univo-pill-tag--navy">soy</span></h2>
           <p class="rblock__text">
-            Estudiante salvadoreño con interés en Recursos Humanos, Psicología y desarrollo organizacional. Con experiencia práctica en gestión financiera, proyectos académicos y liderazgo juvenil.
+            Estudiante salvadoreño de Psicología con interés en el comportamiento humano, la salud mental y el desarrollo organizacional.
           </p>
           <p class="rblock__text">
-            Me apasiona conectar la gestión organizacional con el desarrollo del talento humano.
+            Me apasiona conectar la escucha clínica y el análisis humano con procesos claros y éticos.
           </p>
           <a class="btn-big" href="sobre-mi.html">
             <span class="btn-big__label">
@@ -161,9 +218,9 @@
     <div class="rblock__inner rblock--dark reveal">
       <div class="rblock__grid">
         <div>
-          <h2 class="rblock__title">Proyectos que <em>administro</em></h2>
+          <h2 class="rblock__title">Proyectos y <span class="univo-pill-tag">archivo</span></h2>
           <p class="rblock__text">
-            Tres proyectos activos: Heliot Media, Windsor y The New Key. Más SIGES y dos trabajos académicos con resultados medibles.
+            Bitácora académica, lecturas, notas de investigación y proyectos personales en desarrollo.
           </p>
           <a class="btn-big btn-big--light" href="proyectos.html">
             <span class="btn-big__label">
@@ -186,7 +243,7 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Formación y <span class="circled">certificaciones</span></h2>
+      <h2 class="dif-title">Formación y <span class="univo-pill-tag univo-pill-tag--navy">certificaciones</span></h2>
     </header>
 
     <div class="dif-grid">
@@ -194,8 +251,8 @@
         <article class="dif-card dif-card--papaya reveal">
           <div class="dif-card__head">
             <span class="dif-card__eyebrow">Educación formal</span>
-            <h3 class="dif-card__title">Instituto de Yamabal</h3>
-            <p class="dif-card__desc">Bachillerato Técnico Vocacional en Administración Contable · 2023 – Actualidad</p>
+            <h3 class="dif-card__title">Psicología · UNIVO</h3>
+            <p class="dif-card__desc">Formación universitaria enfocada en fundamentos psicológicos, evaluación y ética profesional.</p>
           </div>
           <div class="dif-card__bottom">
             <a class="dif-cta" href="formacion.html">
@@ -225,14 +282,14 @@
   </section>
 
   <div class="big-headings">
-    <h2 class="big-heading reveal">Construir cada día, <em>aunque sea un poco</em></h2>
+    <h2 class="big-heading reveal">Construir cada día, <span class="univo-pill-tag univo-pill-tag--navy">con criterio</span></h2>
   </div>
 
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">Si algo de aquí <em>resuena</em>, hablemos</h2>
-        <p class="final-cta__text">Disponible para oportunidades de aprendizaje, colaboración, prácticas y proyectos.</p>
+        <h2 class="final-cta__title">Si algo de aquí <span class="univo-pill-tag">resuena</span>, hablemos</h2>
+        <p class="final-cta__text">Disponible para espacios académicos, lecturas compartidas, prácticas y colaboración.</p>
         <a class="btn-big btn-big--light" href="contacto.html">
           <span class="btn-big__label">
             Ir a contacto
