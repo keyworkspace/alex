@@ -3,13 +3,21 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sobre mí · Alex Workspace</title>
-<meta name="description" content="Alexander Hernández · Licenciatura en Psicología en la Universidad de Oriente (UNIVO)." />
+<title>Formación · Alex Workspace</title>
+<meta name="description" content="Educación formal, certificaciones y formación continua." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
-<script src="layout.js"></script>
+<link rel="stylesheet" href="cuenta-regresiva.css" />
+<script src="layout.js?v=7"></script>
+
+<!-- CSS crítico de la cuenta regresiva + ajustes locales @univo -->
 <style>
-  /* Ajustes locales @univo (coherentes con index.html, sin invadir styles.css) */
+  .cuenta__reveal { display: none; }
+  .cuenta[data-state="revealed"] .cuenta__reveal { display: block; }
+  .cuenta[data-state="revealed"] .cuenta__head,
+  .cuenta[data-state="revealed"] .cuenta__grid,
+  .cuenta[data-state="revealed"] .cuenta__foot { display: none; }
+
   .univo-pill {
     display: inline-block;
     padding: 0.08em 0.36em 0.14em;
@@ -34,7 +42,7 @@
     right: 0;
     bottom: 0;
     width: 100%;
-    height: 84px;
+    height: 80px;
     z-index: 3;
     pointer-events: none;
   }
@@ -70,16 +78,17 @@
     </svg>
     <div class="page-portada__overlay" aria-hidden="true"></div>
     <div class="page-portada__contenido">
-      <h1 class="page-portada__titulo">Quién <span class="univo-pill univo-pill--gold">soy</span></h1>
+      <span class="page-portada__tag">Formación Continua</span>
+      <h1 class="page-portada__titulo">Lo que he <span class="univo-pill univo-pill--gold">aprendido</span></h1>
       <p class="page-portada__lead">
-        Estudiante salvadoreño de Licenciatura en Psicología en la Universidad de Oriente (UNIVO).
+        Educación formal, certificaciones verificables y aprendizaje continuo. Todo lo que aparece aquí tiene evidencia: credencial, certificado o institución.
       </p>
     </div>
 
-    <!-- Patron de ondas agua propio de "sobre-mi": doble lazo asimetrico + acento dorado -->
-    <svg class="page-portada__ribbon" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true">
+    <!-- Patrón de ondas agua propio de "formacion": onda escalonada con lazo invertido y trazo fino aqua -->
+    <svg class="page-portada__ribbon" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
       <path
-        d="M 24 62 C 165 28, 255 76, 365 56 C 425 45, 448 14, 412 14 C 378 14, 386 68, 462 66 C 630 62, 745 20, 895 44 C 958 54, 988 76, 1024 64 C 1054 54, 1050 22, 1020 26 C 994 30, 1005 70, 1115 62 C 1245 52, 1335 34, 1418 52"
+        d="M 18 44 C 190 74, 340 24, 520 56 C 600 70, 650 68, 695 52 C 735 38, 725 14, 760 16 C 795 18, 785 68, 875 62 C 1060 50, 1245 28, 1422 58"
         fill="none"
         stroke="#0D9B9A"
         stroke-width="6.5"
@@ -88,56 +97,128 @@
         vector-effect="non-scaling-stroke"
       />
       <path
-        d="M 885 72 C 1040 76, 1220 66, 1412 72"
+        d="M 28 66 C 240 62, 460 72, 690 68"
         fill="none"
-        stroke="#F6B715"
-        stroke-width="2.5"
+        stroke="#00C7C2"
+        stroke-width="2"
         stroke-linecap="round"
-        opacity="0.7"
+        opacity="0.55"
         vector-effect="non-scaling-stroke"
       />
     </svg>
   </div>
 
+  <!-- ============================================================
+       PRÓXIMAMENTE · cuenta regresiva con reveal
+       Cambia data-cuenta-target por la fecha real en la que quieres
+       que se muestre el mensaje. Formato ISO: YYYY-MM-DDTHH:MM:SS
+       ============================================================ -->
   <div class="rblock" style="margin-top:1.25rem;">
-    <div class="rblock__inner rblock--lightblue reveal">
+    <div class="rblock__inner rblock--purple reveal">
       <div class="rblock__grid">
         <div>
-          <h2 class="rblock__title">Lo que me <span class="univo-pill univo-pill--navy">define</span></h2>
-          <p class="rblock__text">
-            Enfocado en comprender el comportamiento humano, la salud mental y el desarrollo organizacional con criterio ético.
+          <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.75;color:var(--orange);">Próximamente · Ciclo 2027</span>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Lo que se <span class="univo-pill univo-pill--gold">viene</span></h2>
+          <p class="rblock__text" style="font-size:1.05rem;opacity:1;">
+            La siguiente etapa ya tiene dirección, nombre y fecha. Cuando la cuenta llegue a cero, todo se va a saber.
           </p>
-          <p class="rblock__text">
-            Combino base de formación comunitaria y voluntariado con una etapa académica centrada en Psicología.
-          </p>
+
+          <div class="cuenta" data-cuenta-target="2026-12-02T00:00:00" data-state="counting">
+
+            <span class="cuenta__head" data-cuenta-head>Faltan</span>
+
+            <div class="cuenta__grid">
+              <div class="cuenta__cell">
+                <span class="cuenta__num" data-cuenta-unit="days">—</span>
+                <span class="cuenta__unit">Días</span>
+              </div>
+              <div class="cuenta__cell">
+                <span class="cuenta__num" data-cuenta-unit="hours">—</span>
+                <span class="cuenta__unit">Horas</span>
+              </div>
+              <div class="cuenta__cell">
+                <span class="cuenta__num" data-cuenta-unit="minutes">—</span>
+                <span class="cuenta__unit">Min</span>
+              </div>
+              <div class="cuenta__cell">
+                <span class="cuenta__num" data-cuenta-unit="seconds">—</span>
+                <span class="cuenta__unit">Seg</span>
+              </div>
+            </div>
+
+            <p class="cuenta__foot" data-cuenta-foot>Cuenta regresiva hasta la siguiente etapa.</p>
+
+            <!-- Bloque que se muestra cuando la cuenta llega a 0 -->
+            <div class="cuenta__reveal">
+              <span class="cuenta__reveal-label">Etapa revelada</span>
+              <h3 class="cuenta__reveal-title">Voy a estudiar <em>Psicología</em> en UNIVO</h3>
+              <p class="cuenta__reveal-text">
+                La siguiente etapa empieza en la <strong>Universidad de Oriente</strong>, en el ciclo 2027. Psicología desde la base formal, con el mismo criterio con el que he construido todo lo demás: comprender a las personas, ordenar con estructura, crear cosas que funcionen.
+              </p>
+              <div class="cuenta__reveal-actions">
+                <a class="btn-big btn-big--light" href="filosofia.html">
+                  <span class="btn-big__label">
+                    Ver filosofía
+                    <span class="btn-big__arrow" aria-hidden="true">→</span>
+                  </span>
+                </a>
+                <a class="btn-big" href="contacto.html" style="background:rgba(255,255,255,0.14);color:#fff;">
+                  <span class="btn-big__label">
+                    Ir a contacto
+                    <span class="btn-big__arrow" aria-hidden="true">→</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
         </div>
         <div style="text-align:right;">
-          <svg viewBox="0 0 200 200" style="width:min(100%,220px);height:auto;color:var(--navy);margin-left:auto;" fill="none" stroke="currentColor" stroke-width="1.3">
-            <circle cx="100" cy="100" r="90" opacity="0.15"/>
-            <circle cx="100" cy="100" r="65" opacity="0.3"/>
-            <circle cx="100" cy="100" r="40" opacity="0.55"/>
-            <circle cx="100" cy="100" r="15"/>
-            <circle cx="100" cy="100" r="4" fill="currentColor"/>
+          <svg viewBox="0 0 200 200" style="width:min(100%,200px);height:auto;color:var(--orange);margin-left:auto;" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="100" cy="100" r="10" fill="currentColor"/>
+            <circle cx="100" cy="100" r="35" opacity="0.55"/>
+            <circle cx="100" cy="100" r="60" opacity="0.3"/>
+            <circle cx="100" cy="100" r="85" opacity="0.14"/>
+            <line x1="100" y1="12" x2="100" y2="38" stroke-dasharray="3 4"/>
           </svg>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="rblock">
-    <div class="rblock__inner rblock--dark reveal">
+  <div class="rblock" style="margin-top:1.25rem;">
+    <div class="rblock__inner rblock--lightblue reveal">
       <div class="rblock__grid">
         <div>
-          <h2 class="rblock__title">Dónde estoy <span class="univo-pill univo-pill--aqua">hoy</span></h2>
-          <ul style="margin-top:1rem;display:flex;flex-direction:column;gap:0.75rem;font-size:1rem;">
-            <li>· Licenciatura en Psicología · Universidad de Oriente (UNIVO)</li>
+          <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;">01 · Educación formal</span>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Trayectoria <span class="univo-pill univo-pill--navy">académica</span></h2>
+          <ul style="margin-top:1rem;display:flex;flex-direction:column;gap:0.9rem;font-size:0.98rem;">
+            <li>
+              <p style="font-weight:700;font-size:1.05rem;">Universidad de Oriente (UNIVO)</p>
+              <p style="opacity:0.75;font-size:0.88rem;">Licenciatura en Psicología · Ingreso / Ciclo 2027</p>
+            </li>
+            <li>
+              <p style="font-weight:700;font-size:1.05rem;">Instituto de Yamabal</p>
+              <p style="opacity:0.75;font-size:0.88rem;">Bachillerato Técnico Vocacional en Administración Contable · 2023 – Actualidad</p>
+            </li>
+            <li>
+              <p style="font-weight:700;font-size:1.05rem;">Programa Oportunidades · Fundación Gloria Kriete</p>
+              <p style="opacity:0.75;font-size:0.88rem;">Complemento académico profesional · 2025 – Actualidad</p>
+            </li>
+            <li>
+              <p style="font-weight:700;font-size:1.05rem;">Liceo Cristiano Reverendo Juan Bueno</p>
+              <p style="opacity:0.75;font-size:0.88rem;">Educación básica · 2013 – 2023</p>
+            </li>
           </ul>
         </div>
         <div style="text-align:right;">
-          <svg viewBox="0 0 200 200" style="width:min(100%,200px);height:auto;color:var(--orange);margin-left:auto;" fill="none" stroke="currentColor" stroke-width="1.2">
-            <path d="M20 100 C 60 40, 140 40, 180 100 C 140 160, 60 160, 20 100 Z"/>
-            <circle cx="100" cy="100" r="28"/>
-            <circle cx="100" cy="100" r="8" fill="currentColor"/>
+          <svg viewBox="0 0 200 200" style="width:min(100%,200px);height:auto;color:var(--purple);margin-left:auto;" fill="none" stroke="currentColor" stroke-width="1.3">
+            <rect x="40" y="30" width="120" height="150" rx="8"/>
+            <line x1="60" y1="60" x2="140" y2="60"/>
+            <line x1="60" y1="85" x2="140" y2="85"/>
+            <line x1="60" y1="110" x2="120" y2="110"/>
+            <line x1="60" y1="135" x2="130" y2="135"/>
           </svg>
         </div>
       </div>
@@ -146,29 +227,33 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Mi <span class="univo-pill univo-pill--gold">enfoque</span></h2>
+      <h2 class="dif-title">Certificaciones <span class="univo-pill univo-pill--aqua">verificables</span></h2>
+      <p style="margin-top:0.9rem;font-size:1rem;opacity:0.7;max-width:60ch;margin-left:auto;margin-right:auto;">
+        Cada una con institución, fecha y credencial cuando aplica.
+      </p>
     </header>
 
     <div class="dif-grid">
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--papaya reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">01 · Personas</span>
-            <h3 class="dif-card__title">Desarrollo humano</h3>
-            <p class="dif-card__desc">Cómo crecemos, nos vinculamos y tomamos decisiones.</p>
+            <span class="dif-card__eyebrow">01 · Google · ago. 2025</span>
+            <h3 class="dif-card__title">Domina la IA con Gemini</h3>
+            <p class="dif-card__desc">Prompting, uso de IA generativa y herramientas de Google para trabajo profesional.</p>
           </div>
           <div class="dif-card__bottom">
-            <div class="dif-card__icon"><svg><use href="#ic-people"/></svg></div>
+            <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
           </div>
         </article>
+
         <article class="dif-card dif-card--purple reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">02 · Contexto</span>
-            <h3 class="dif-card__title">Cultura y vínculos</h3>
-            <p class="dif-card__desc">Cómo los entornos y procesos influyen en el bienestar.</p>
+            <span class="dif-card__eyebrow">02 · Platzi · mar. 2026</span>
+            <h3 class="dif-card__title">Curso de Emprendimiento para Jóvenes</h3>
+            <p class="dif-card__desc">Modelos de negocio, autonomía y gestión inicial de proyectos emprendedores.</p>
           </div>
           <div class="dif-card__bottom">
-            <div class="dif-card__icon"><svg><use href="#ic-compass"/></svg></div>
+            <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
           </div>
         </article>
       </div>
@@ -176,111 +261,115 @@
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--yellow reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">03 · Método</span>
-            <h3 class="dif-card__title">Del análisis a la acción</h3>
-            <p class="dif-card__desc">Convertir ideas en hábitos y proyectos concretos.</p>
+            <span class="dif-card__eyebrow">03 · Platzi · dic. 2025</span>
+            <h3 class="dif-card__title">Curso de Reclutamiento de Talento</h3>
+            <p class="dif-card__desc">Análisis competitivo, entrevistas por competencias y gestión del talento humano.</p>
           </div>
           <div class="dif-card__bottom">
-            <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
+            <div class="dif-card__icon"><svg><use href="#ic-cert"/></svg></div>
           </div>
         </article>
+
         <article class="dif-card dif-card--lightblue reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">04 · Hábito</span>
-            <h3 class="dif-card__title">Aprendizaje continuo</h3>
-            <p class="dif-card__desc">Lectura, observación y formación constante.</p>
+            <span class="dif-card__eyebrow">04 · Platzi · dic. 2025</span>
+            <h3 class="dif-card__title">Optimización de LinkedIn para Empresas y Startups</h3>
+            <p class="dif-card__desc">Presencia digital profesional, marca personal y comunicación en LinkedIn.</p>
           </div>
           <div class="dif-card__bottom">
-            <div class="dif-card__icon"><svg><use href="#ic-heart"/></svg></div>
+            <div class="dif-card__icon"><svg><use href="#ic-cert"/></svg></div>
           </div>
         </article>
       </div>
-    </div>
-  </section>
 
-  <section class="dif-section" style="padding-top:1rem;">
-    <header class="dif-head reveal">
-      <h2 class="dif-title">Habilidades <span class="univo-pill univo-pill--navy">clave</span></h2>
-    </header>
-
-    <div class="dif-grid">
       <div class="dif-row dif-row--2">
-        <article class="dif-card dif-card--papaya reveal">
+        <article class="dif-card dif-card--deep reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">Herramientas</span>
-            <h3 class="dif-card__title">Productividad y diseño</h3>
-            <p class="dif-card__desc">Google Workspace, Microsoft Office, Canva, Adobe Illustrator y hojas de cálculo.</p>
+            <span class="dif-card__eyebrow">05 · Canva · oct. 2025</span>
+            <h3 class="dif-card__title">Fundamentos para docentes</h3>
+            <p class="dif-card__desc">Diseño pedagógico, personalización de plantillas y uso de IA para la enseñanza.</p>
+          </div>
+          <div class="dif-card__bottom">
+            <div class="dif-card__icon"><svg><use href="#ic-book"/></svg></div>
+          </div>
+        </article>
+
+        <article class="dif-card dif-card--cream reveal">
+          <div class="dif-card__head">
+            <span class="dif-card__eyebrow">06 · CREO El Salvador · abr. 2025</span>
+            <h3 class="dif-card__title">Liderazgo Ciudadano</h3>
+            <p class="dif-card__desc">Responsabilidad social, gestión de proyectos comunitarios y liderazgo juvenil.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
           </div>
         </article>
+      </div>
+
+      <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--purple reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">Comunicación</span>
-            <h3 class="dif-card__title">Redacción y escucha</h3>
-            <p class="dif-card__desc">Comunicación efectiva, entrevistas, presentaciones y trabajo colaborativo.</p>
+            <span class="dif-card__eyebrow">07 · Aflatoun International · abr. 2025</span>
+            <h3 class="dif-card__title">Gestión de Proyectos</h3>
+            <p class="dif-card__desc">Metodologías de gestión, planificación y herramientas de productividad.</p>
           </div>
           <div class="dif-card__bottom">
-            <div class="dif-card__icon"><svg><use href="#ic-people"/></svg></div>
+            <div class="dif-card__icon"><svg><use href="#ic-compass"/></svg></div>
+          </div>
+        </article>
+
+        <article class="dif-card dif-card--papaya reveal">
+          <div class="dif-card__head">
+            <span class="dif-card__eyebrow">08 · Fundación Carlos Slim · feb. 2025</span>
+            <h3 class="dif-card__title">Grammatica por todas partes</h3>
+            <p class="dif-card__desc">Gramática y ortografía aplicada al español profesional.</p>
+          </div>
+          <div class="dif-card__bottom">
+            <div class="dif-card__icon"><svg><use href="#ic-book"/></svg></div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="dif-section" style="padding-top:1rem;">
-    <header class="dif-head reveal">
-      <h2 class="dif-title">Voluntariado <span class="univo-pill univo-pill--aqua">y servicio</span></h2>
-    </header>
-
-    <div class="dif-grid">
-      <div class="dif-row" style="grid-template-columns:repeat(3,1fr);">
-        <article class="dif-card dif-card--purple reveal" style="min-height:300px;">
-          <div class="dif-card__head">
-            <span class="dif-card__eyebrow">Instituto de Yamabal · 2025</span>
-            <h3 class="dif-card__title" style="font-size:1.15rem;">Tutor de inglés</h3>
-            <p class="dif-card__desc">Facilitador de nivel A2 adaptado a estudiantes en formación.</p>
+  <div class="rblock">
+    <div class="rblock__inner rblock--dark reveal">
+      <div class="rblock__grid">
+        <div>
+          <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;color:var(--yellow);">02 · Idiomas</span>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Idiomas que <span class="univo-pill univo-pill--gold">hablo</span></h2>
+          <div style="margin-top:1.25rem;display:flex;flex-direction:column;gap:1rem;">
+            <div>
+              <p style="font-weight:800;font-size:1.15rem;">Español</p>
+              <p style="opacity:0.7;font-size:0.88rem;">Competencia bilingüe o nativa</p>
+            </div>
+            <div>
+              <p style="font-weight:800;font-size:1.15rem;">Inglés</p>
+              <p style="opacity:0.7;font-size:0.88rem;">Competencia básica · Duolingo Score 60 · en formación continua</p>
+            </div>
           </div>
-          <div class="dif-card__bottom">
-            <div class="dif-card__icon" style="width:60px;height:60px;"><svg style="width:28px;height:28px;"><use href="#ic-book"/></svg></div>
-          </div>
-        </article>
-
-        <article class="dif-card dif-card--papaya reveal" style="min-height:300px;">
-          <div class="dif-card__head">
-            <span class="dif-card__eyebrow">Instituto de Yamabal · 2025</span>
-            <h3 class="dif-card__title" style="font-size:1.15rem;">Consejero vocacional</h3>
-            <p class="dif-card__desc">Apoyo a jóvenes en la exploración de intereses y rutas formativas.</p>
-          </div>
-          <div class="dif-card__bottom">
-            <div class="dif-card__icon" style="width:60px;height:60px;"><svg style="width:28px;height:28px;"><use href="#ic-compass"/></svg></div>
-          </div>
-        </article>
-
-        <article class="dif-card dif-card--lightblue reveal" style="min-height:300px;">
-          <div class="dif-card__head">
-            <span class="dif-card__eyebrow">Alcaldía de Yamabal · 2024–2026</span>
-            <h3 class="dif-card__title" style="font-size:1.15rem;">Voluntariado ambiental</h3>
-            <p class="dif-card__desc">Jornadas de limpieza y reforestación junto a la comunidad local.</p>
-          </div>
-          <div class="dif-card__bottom">
-            <div class="dif-card__icon" style="width:60px;height:60px;"><svg style="width:28px;height:28px;"><use href="#ic-leaf"/></svg></div>
-          </div>
-        </article>
+        </div>
+        <div style="text-align:right;">
+          <svg viewBox="0 0 200 200" style="width:min(100%,200px);height:auto;color:var(--yellow);margin-left:auto;" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="100" cy="100" r="80"/>
+            <ellipse cx="100" cy="100" rx="80" ry="35"/>
+            <ellipse cx="100" cy="100" rx="35" ry="80"/>
+            <line x1="20" y1="100" x2="180" y2="100"/>
+          </svg>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
 
   <div class="big-headings">
-    <h2 class="big-heading reveal">Comprender <em>antes de decidir</em></h2>
+    <h2 class="big-heading reveal">Aprender cada día, <em>aunque sea un poco</em></h2>
   </div>
 
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">Hablemos si algo <span class="univo-pill univo-pill--white">resuena</span></h2>
-        <p class="final-cta__text">Disponible para espacios académicos, lecturas compartidas y colaboración.</p>
+        <h2 class="final-cta__title">¿Coincidimos en algo de <span class="univo-pill univo-pill--white">esto</span>?</h2>
+        <p class="final-cta__text">Disponible para conversar sobre formación, proyectos o colaboraciones.</p>
         <a class="btn-big btn-big--light" href="contacto.html">
           <span class="btn-big__label">
             Ir a contacto
@@ -296,5 +385,6 @@
 <aw-footer></aw-footer>
 
 <script src="app.js"></script>
+<script src="cuenta-regresiva.js"></script>
 </body>
 </html>
