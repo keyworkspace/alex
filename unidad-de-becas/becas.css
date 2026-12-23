@@ -1,6 +1,16 @@
 /* ==========================================================================
    BECAS · estilos compartidos para todas las fichas dentro de /unidad-de-becas/
+   Actualizado a la identidad @univo (#06315D navy · #0D9B9A aqua · #F6B715 gold)
    ========================================================================== */
+
+:root {
+  --beca-navy: #06315D;
+  --beca-navy-deep: #042240;
+  --beca-aqua: #0D9B9A;
+  --beca-gold: #F6B715;
+  --beca-surface: #F4F7FA;
+  --beca-border: rgba(6, 49, 93, 0.14);
+}
 
 .beca-wrap {
   max-width: var(--max);
@@ -8,10 +18,28 @@
   padding: 0 var(--gutter);
 }
 
+/* Píldoras locales @univo para titulares y etiquetas de ficha */
+.univo-pill {
+  display: inline-block;
+  padding: 0.08em 0.36em 0.14em;
+  margin: 0 0.06em;
+  border-radius: 0.28em;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.05;
+  vertical-align: baseline;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.univo-pill--white { background: #FFFFFF; color: var(--beca-navy); box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16); }
+.univo-pill--navy  { background: var(--beca-navy); color: #FFFFFF; box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18); }
+.univo-pill--aqua  { background: var(--beca-aqua); color: #FFFFFF; box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22); }
+.univo-pill--gold  { background: var(--beca-gold); color: var(--beca-navy); box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22); }
+
 /* ---------- HERO ---------- */
 .beca-hero {
   padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3rem, 5vw, 4rem);
-  border-bottom: 1px solid rgba(20,63,89,0.1);
+  border-bottom: 1px solid var(--beca-border);
 }
 
 .beca-hero__grid {
@@ -29,35 +57,36 @@
   font-size: 0.62rem;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--beca-aqua);
   margin-bottom: 1.5rem;
 }
 .beca-hero__eyebrow::before {
   content: '';
   width: 32px;
-  height: 1px;
-  background: var(--gold);
+  height: 2px;
+  border-radius: 2px;
+  background: var(--beca-gold);
 }
 
 .beca-hero__title {
   font-family: var(--ui);
   font-weight: 800;
   font-size: clamp(2.2rem, 4.5vw, 3.4rem);
-  line-height: 1.02;
-  letter-spacing: -0.045em;
-  color: var(--navy);
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  color: var(--beca-navy);
   margin: 0 0 1.5rem;
   max-width: 14ch;
 }
 .beca-hero__title em {
   font-style: normal;
-  color: var(--teal);
+  color: var(--beca-aqua);
 }
 
 .beca-hero__lead {
   font-size: 1.05rem;
   line-height: 1.7;
-  color: var(--navy);
+  color: var(--beca-navy);
   opacity: 0.85;
   max-width: 52ch;
   margin: 0;
@@ -79,13 +108,13 @@
 .beca-ficha {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid rgba(20,63,89,0.15);
-  border-bottom: 1px solid rgba(20,63,89,0.15);
+  border-top: 1px solid var(--beca-border);
+  border-bottom: 1px solid var(--beca-border);
   margin-top: 2rem;
 }
 .beca-ficha__item {
   padding: 1.5rem 1.5rem 1.5rem 0;
-  border-right: 1px solid rgba(20,63,89,0.15);
+  border-right: 1px solid var(--beca-border);
 }
 .beca-ficha__item:last-child { border-right: none; }
 .beca-ficha__label {
@@ -93,8 +122,8 @@
   font-size: 0.58rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--navy);
-  opacity: 0.55;
+  color: var(--beca-navy);
+  opacity: 0.6;
   display: block;
   margin-bottom: 0.6rem;
 }
@@ -103,7 +132,7 @@
   font-weight: 800;
   font-size: 1.15rem;
   letter-spacing: -0.025em;
-  color: var(--navy);
+  color: var(--beca-navy);
   line-height: 1.15;
 }
 .beca-ficha__value small {
@@ -112,18 +141,18 @@
   font-weight: 400;
   font-size: 0.8rem;
   letter-spacing: 0;
-  opacity: 0.65;
+  opacity: 0.68;
   margin-top: 0.35rem;
 }
 
 @media (max-width: 900px) {
   .beca-ficha { grid-template-columns: 1fr 1fr; }
   .beca-ficha__item:nth-child(2) { border-right: none; }
-  .beca-ficha__item:nth-child(-n+2) { border-bottom: 1px solid rgba(20,63,89,0.15); }
+  .beca-ficha__item:nth-child(-n+2) { border-bottom: 1px solid var(--beca-border); }
 }
 @media (max-width: 480px) {
   .beca-ficha { grid-template-columns: 1fr; }
-  .beca-ficha__item { border-right: none; border-bottom: 1px solid rgba(20,63,89,0.15); padding-right: 0; }
+  .beca-ficha__item { border-right: none; border-bottom: 1px solid var(--beca-border); padding-right: 0; }
   .beca-ficha__item:last-child { border-bottom: none; }
 }
 
@@ -132,7 +161,7 @@
   padding: clamp(3rem, 6vw, 5rem) 0;
 }
 .beca-section--soft {
-  background: #F5F7FA;
+  background: var(--beca-surface);
 }
 .beca-section__head {
   display: grid;
@@ -140,7 +169,7 @@
   gap: 2rem;
   align-items: end;
   padding-bottom: 1.75rem;
-  border-bottom: 1px solid rgba(20,63,89,0.15);
+  border-bottom: 1px solid var(--beca-border);
   margin-bottom: 3rem;
 }
 .beca-section__head h2 {
@@ -149,18 +178,18 @@
   font-size: clamp(1.5rem, 2.6vw, 2.1rem);
   letter-spacing: -0.035em;
   line-height: 1.1;
-  color: var(--navy);
+  color: var(--beca-navy);
   margin: 0;
   max-width: 22ch;
 }
 .beca-section__head h2 em {
   font-style: normal;
-  color: var(--teal);
+  color: var(--beca-aqua);
 }
 .beca-section__head .sub {
   font-size: 0.95rem;
-  color: var(--navy);
-  opacity: 0.7;
+  color: var(--beca-navy);
+  opacity: 0.72;
   max-width: 38ch;
   text-align: right;
   justify-self: end;
@@ -188,11 +217,11 @@
   font-size: clamp(3.5rem, 7vw, 5.5rem);
   line-height: 1;
   letter-spacing: -0.06em;
-  color: var(--gold);
+  color: var(--beca-gold);
 }
 .beca-proceso__month span {
   font-size: 0.95rem;
-  color: var(--navy);
+  color: var(--beca-navy);
   opacity: 0.75;
   max-width: 18ch;
   line-height: 1.4;
@@ -200,7 +229,7 @@
 .beca-proceso__copy p {
   font-size: 1.02rem;
   line-height: 1.7;
-  color: var(--navy);
+  color: var(--beca-navy);
   opacity: 0.85;
   margin: 0 0 1rem;
 }
@@ -210,7 +239,7 @@
   margin: 1.5rem 0 0;
   display: grid;
   gap: 0.75rem;
-  border-top: 1px solid rgba(20,63,89,0.12);
+  border-top: 1px solid rgba(6, 49, 93, 0.12);
   counter-reset: beca-step;
 }
 .beca-proceso__list li {
@@ -219,7 +248,7 @@
   gap: 1rem;
   align-items: baseline;
   font-size: 0.96rem;
-  color: var(--navy);
+  color: var(--beca-navy);
   line-height: 1.5;
 }
 .beca-proceso__list li::before {
@@ -229,7 +258,7 @@
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--teal);
+  color: var(--beca-aqua);
 }
 @media (max-width: 860px) {
   .beca-proceso { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -240,31 +269,31 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1px;
-  background: rgba(20,63,89,0.15);
-  border: 1px solid rgba(20,63,89,0.15);
-  border-radius: 4px;
+  background: var(--beca-border);
+  border: 1px solid var(--beca-border);
+  border-radius: 10px;
   overflow: hidden;
 }
 .beca-card {
-  background: #fff;
+  background: #FFFFFF;
   padding: 2.25rem 1.85rem;
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
   transition: background 0.25s ease;
 }
-.beca-card:hover { background: #0D2F44; }
+.beca-card:hover { background: var(--beca-navy-deep); }
 .beca-card:hover .beca-card__kicker,
 .beca-card:hover .beca-card__title,
-.beca-card:hover .beca-card__desc { color: #fff; }
-.beca-card:hover .beca-card__icon { background: var(--gold); }
-.beca-card:hover .beca-card__icon svg { stroke: #0D2F44; }
+.beca-card:hover .beca-card__desc { color: #FFFFFF; }
+.beca-card:hover .beca-card__icon { background: var(--beca-gold); }
+.beca-card:hover .beca-card__icon svg { stroke: var(--beca-navy); }
 
 .beca-card__icon {
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: rgba(20,63,89,0.08);
+  background: rgba(6, 49, 93, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -274,7 +303,7 @@
 .beca-card__icon svg {
   width: 24px;
   height: 24px;
-  stroke: var(--navy);
+  stroke: var(--beca-navy);
   fill: none;
   stroke-width: 1.7;
   stroke-linecap: round;
@@ -286,7 +315,7 @@
   font-size: 0.6rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--beca-aqua);
   transition: color 0.25s ease;
 }
 .beca-card__title {
@@ -295,15 +324,15 @@
   font-size: 1.05rem;
   letter-spacing: -0.02em;
   line-height: 1.25;
-  color: var(--navy);
+  color: var(--beca-navy);
   margin: 0;
   transition: color 0.25s ease;
 }
 .beca-card__desc {
   font-size: 0.94rem;
   line-height: 1.55;
-  color: var(--navy);
-  opacity: 0.75;
+  color: var(--beca-navy);
+  opacity: 0.78;
   margin: 0;
   transition: color 0.25s ease;
 }
@@ -316,7 +345,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   padding-top: 2rem;
-  border-top: 1px solid rgba(20,63,89,0.15);
+  border-top: 1px solid var(--beca-border);
 }
 .beca-contacto__item {
   display: flex;
@@ -329,11 +358,11 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: rgba(5,166,150,0.1);
+  background: rgba(13, 155, 154, 0.12);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--teal);
+  color: var(--beca-aqua);
 }
 .beca-contacto__icon svg {
   width: 22px;
@@ -349,23 +378,23 @@
   font-size: 0.6rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--navy);
-  opacity: 0.6;
+  color: var(--beca-navy);
+  opacity: 0.62;
 }
 .beca-contacto__value {
   font-family: var(--ui);
   font-weight: 700;
   font-size: 1rem;
   letter-spacing: -0.015em;
-  color: var(--navy);
+  color: var(--beca-navy);
   word-break: break-word;
   line-height: 1.3;
 }
 .beca-contacto__value a {
-  color: var(--teal);
+  color: var(--beca-aqua);
   text-decoration: underline;
   text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
+  text-decoration-thickness: 1.2px;
 }
 @media (max-width: 720px) {
   .beca-contacto { grid-template-columns: 1fr; gap: 1.75rem; }
@@ -380,8 +409,8 @@
 .beca-nota p {
   font-size: 0.98rem;
   line-height: 1.7;
-  color: var(--navy);
-  opacity: 0.75;
+  color: var(--beca-navy);
+  opacity: 0.78;
   margin: 0 0 1rem;
 }
 .beca-nota p:last-child { margin-bottom: 0; }
@@ -392,16 +421,16 @@
   flex-direction: column;
   gap: 1.25rem;
   padding: 1.75rem;
-  border: 1px solid rgba(20,63,89,0.15);
-  border-radius: 4px;
-  background: rgba(20,63,89,0.02);
+  border: 1px solid var(--beca-border);
+  border-radius: 10px;
+  background: rgba(6, 49, 93, 0.025);
 }
 .beca-countdown__label {
   font-family: var(--mono);
   font-size: 0.6rem;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--beca-aqua);
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -411,7 +440,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--teal);
+  background: var(--beca-aqua);
   animation: becaPulse 1.6s ease-in-out infinite;
 }
 @keyframes becaPulse {
@@ -421,13 +450,13 @@
 .beca-countdown__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid rgba(20,63,89,0.12);
-  border-bottom: 1px solid rgba(20,63,89,0.12);
+  border-top: 1px solid rgba(6, 49, 93, 0.12);
+  border-bottom: 1px solid rgba(6, 49, 93, 0.12);
 }
 .beca-countdown__cell {
   padding: 1rem 0.25rem;
   text-align: center;
-  border-right: 1px solid rgba(20,63,89,0.12);
+  border-right: 1px solid rgba(6, 49, 93, 0.12);
 }
 .beca-countdown__cell:last-child { border-right: none; }
 .beca-countdown__num {
@@ -436,7 +465,7 @@
   font-size: clamp(1.6rem, 3.5vw, 2.4rem);
   line-height: 1;
   letter-spacing: -0.05em;
-  color: var(--navy);
+  color: var(--beca-navy);
   font-variant-numeric: tabular-nums;
   display: block;
   margin-bottom: 0.35rem;
@@ -446,38 +475,39 @@
   font-size: 0.52rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--navy);
-  opacity: 0.55;
+  color: var(--beca-navy);
+  opacity: 0.58;
 }
 .beca-countdown__foot {
   font-size: 0.85rem;
   line-height: 1.5;
-  color: var(--navy);
-  opacity: 0.7;
+  color: var(--beca-navy);
+  opacity: 0.72;
   margin: 0;
 }
 .beca-countdown__foot strong {
   font-weight: 700;
   opacity: 1;
-  color: var(--navy);
+  color: var(--beca-navy);
 }
 .beca-countdown[data-state="open"] {
-  border-color: rgba(5,166,150,0.4);
-  background: rgba(5,166,150,0.04);
+  border-color: rgba(13, 155, 154, 0.45);
+  background: rgba(13, 155, 154, 0.06);
 }
-.beca-countdown[data-state="open"] .beca-countdown__label { color: var(--teal); }
+.beca-countdown[data-state="open"] .beca-countdown__label { color: var(--beca-aqua); }
 .beca-countdown[data-state="open"] .beca-countdown__label::before { animation: none; }
-.beca-countdown[data-state="open"] .beca-countdown__num { color: var(--teal); }
+.beca-countdown[data-state="open"] .beca-countdown__num { color: var(--beca-aqua); }
 @media (max-width: 480px) {
   .beca-countdown__num { font-size: 1.35rem; }
   .beca-countdown__unit { font-size: 0.48rem; letter-spacing: 0.12em; }
 }
+
 /* ---------- AGENDA / CALENDARIO ---------- */
 .beca-agenda {
   list-style: none;
   padding: 0;
   margin: 0;
-  border-top: 1px solid rgba(20,63,89,0.15);
+  border-top: 1px solid var(--beca-border);
 }
 
 .beca-agenda__item {
@@ -486,7 +516,7 @@
   gap: 2rem;
   align-items: baseline;
   padding: 1.5rem 0;
-  border-bottom: 1px solid rgba(20,63,89,0.15);
+  border-bottom: 1px solid var(--beca-border);
   transition: background 0.2s ease, padding 0.3s ease;
 }
 
@@ -506,7 +536,7 @@
   font-size: 1.55rem;
   line-height: 1;
   letter-spacing: -0.045em;
-  color: var(--navy);
+  color: var(--beca-navy);
   font-variant-numeric: tabular-nums;
 }
 
@@ -515,21 +545,21 @@
   font-size: 0.6rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--navy);
-  opacity: 0.55;
+  color: var(--beca-navy);
+  opacity: 0.58;
 }
 
 .beca-agenda__label {
   font-size: 1rem;
   line-height: 1.55;
-  color: var(--navy);
+  color: var(--beca-navy);
   opacity: 0.85;
   max-width: 60ch;
 }
 
 /* Fila destacada · la que cierra la convocatoria */
 .beca-agenda__item--key .beca-agenda__day {
-  color: var(--gold);
+  color: var(--beca-gold);
 }
 
 .beca-agenda__item--key .beca-agenda__label {
@@ -542,7 +572,7 @@
   display: inline-block;
   width: 6px;
   height: 6px;
-  background: var(--gold);
+  background: var(--beca-gold);
   border-radius: 50%;
   margin-left: 0.6rem;
   vertical-align: middle;
