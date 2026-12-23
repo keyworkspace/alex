@@ -1,10 +1,6 @@
 /* ==========================================================================
    LAYOUT · Header + Footer · Alex Workspace
-   v8 · 2026
-   - Eliminada Unidad de Orientación Vocacional (menú, rutas)
-   - Eliminado enlace a Heliot Media (roto)
-   - Eliminada la IIFE duplicada (v3)
-   - Incluye Unidad de Talento Humano en el menú
+   v9 · 2026 (auto-sync sin editar HTML)
    ========================================================================== */
 (function () {
   'use strict';
@@ -153,25 +149,33 @@
     document.head.appendChild(style);
   }
 
-  function renderAll() {
+  function renderAll(force) {
     ensureStyles();
     var header = document.querySelector('aw-header');
-    if (header && !header.hasAttribute('data-aw-rendered')) {
-      try { header.innerHTML = renderHeader(); header.setAttribute('data-aw-rendered', ''); }
-      catch (e) { console.error('[aw-layout] header:', e); }
+    if (header && (force || !header.hasAttribute('data-aw-rendered'))) {
+      try {
+        header.innerHTML = renderHeader();
+        header.setAttribute('data-aw-rendered', 'v9');
+      } catch (e) { console.error('[aw-layout] header:', e); }
     }
     var footer = document.querySelector('aw-footer');
-    if (footer && !footer.hasAttribute('data-aw-rendered')) {
-      try { footer.innerHTML = renderFooter(); footer.setAttribute('data-aw-rendered', ''); }
-      catch (e) { console.error('[aw-layout] footer:', e); }
+    if (footer && (force || !footer.hasAttribute('data-aw-rendered'))) {
+      try {
+        footer.innerHTML = renderFooter();
+        footer.setAttribute('data-aw-rendered', 'v9');
+      } catch (e) { console.error('[aw-layout] footer:', e); }
+    }
+    var yearEl = document.getElementById('year');
+    if (yearEl && !yearEl.textContent.trim()) {
+      yearEl.textContent = String(new Date().getFullYear());
     }
   }
 
+  renderAll(true);
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', renderAll);
-  } else {
-    renderAll();
+    document.addEventListener('DOMContentLoaded', function () { renderAll(true); });
   }
-  window.addEventListener('load', renderAll);
-  console.log('[aw-layout] v8 cargado');
+  window.addEventListener('load', function () { renderAll(true); });
+  console.log('[aw-layout] v9 cargado');
 })();
