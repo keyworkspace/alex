@@ -3,32 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual de Marca v3.0 · Alex Workspace</title>
-<meta name="description" content="Manual de marca v3.0 de Alex Workspace: identidad, color, tipografía, voz, componentes y reglas de transparencia.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23143F59'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, Kumbh Sans, sans-serif' font-size='62' font-weight='800' fill='%23F29A2E' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E">
+<title>Manual de Marca · Alex Workspace</title>
+<meta name="description" content="Manual de marca de Alex Workspace: identidad, color, tipografía, voz y componentes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500;600;700&family=Kumbh+Sans:wght@300;400;500;600;700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ==========================================================================
    MANUAL DE MARCA · ALEX WORKSPACE
    ========================================================================== */
 :root{
-  /* Paleta UNIVO / Alex Workspace */
-  --navy:         #143F59;
-  --navy-deep:    #0D2F44;
-  --navy-mid:     #1E5470;
-  --navy-soft:    #C8D6DE;
-  
-  --teal:         #05A696;
-  --teal-mid:     #038A7C;
-  --teal-soft:    #C8E6E1;
-  
-  --gold:         #BF9445;
-  --gold-soft:    #E0D0A8;
-  
-  --orange:       #F29A2E;
-  --orange-soft:  #FBD7A8;
+  /* Paleta v3 · Alex Workspace (@univo) */
+  --navy:         #06315D;
+  --navy-deep:    #042240;
+  --navy-mid:     #114A7A;
+  --navy-soft:    #C7D6E3;
+
+  --teal:         #0D9B9A;
+  --teal-mid:     #097E7D;
+  --teal-soft:    #C9E7E5;
+
+  --gold:         #F6B715;
+  --gold-soft:    #FBE8B0;
+
+  --orange:       #F6B715;
+  --orange-soft:  #FBE8B0;
 
   /* Mapeo semántico */
   --purple:       var(--navy);
@@ -36,31 +36,31 @@
   --purple-mid:   var(--navy-mid);
   --purple-soft:  var(--navy-soft);
 
-  --papaya:       var(--gold);
-  --papaya-soft:  var(--gold-soft);
-  --yellow:       var(--orange);
-  --yellow-soft:  var(--orange-soft);
+  --papaya:       var(--teal);
+  --papaya-soft:  var(--teal-soft);
+  --yellow:       var(--gold);
+  --yellow-soft:  var(--gold-soft);
 
   --lightblue:    var(--teal-soft);
-  
+
   --green:        var(--teal);
-  --green-soft:   #B8E5CE;
+  --green-soft:   #C9E7E5;
   --red:          #E63946;
 
   /* Neutros */
-  --ink:          #143F59;
-  --ink-soft:     #4A6B82;
-  --paper:        #F2F2F2;
-  --paper-warm:   #EAEAEA;
-  --gray:         #E5E5E5;
-  --line:         #D5D5D5;
+  --ink:          #06315D;
+  --ink-soft:     #3F5F7A;
+  --paper:        #F4F6F8;
+  --paper-warm:   #ECEFF2;
+  --gray:         #E5E9ED;
+  --line:         #D3DCE4;
 
-  /* Tipografía — CORREGIDO: Kumbh Sans para todo lo que sea título/display */
-  --display:  'Kumbh Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --ui:       'Kumbh Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --accent:   'Roboto', 'Kumbh Sans', sans-serif;
+  /* Tipografía v3 */
+  --display:  'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ui:       'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --accent:   'Plus Jakarta Sans', sans-serif;
   --mono:     'IBM Plex Mono', ui-monospace, monospace;
-  --script:   'Caveat', 'Outfit', system-ui, cursive;
+  --script:   'Caveat', cursive;
 
   --gutter:clamp(1.25rem,4vw,3.5rem);
   --max:1240px;
@@ -86,21 +86,24 @@ ul,ol{list-style:none;}
 button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;}
 
+
+.brand-pill{
+  display:inline-block;
+  padding:0.08em 0.36em 0.14em;
+  margin:0 0.06em;
+  border-radius:0.28em;
+  font-style:normal;
+  font-weight:800;
+  line-height:1.05;
+  vertical-align:baseline;
+}
+.brand-pill--gold{background:var(--gold);color:var(--navy);}
+.brand-pill--aqua{background:var(--teal);color:#fff;}
+.brand-pill--white{background:#fff;color:var(--navy);}
+.brand-pill--navy{background:var(--navy);color:#fff;}
+
 /* ---------- LAYOUT ---------- */
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter);}
-
-
-/* Pills @univo y navegación activa */
-.univo-pill{
-  display:inline-block;padding:0.06em 0.34em 0.12em;margin:0 0.05em;
-  border-radius:0.28em;font-style:normal;font-weight:800;line-height:1.05;
-  vertical-align:baseline;box-decoration-break:clone;-webkit-box-decoration-break:clone;
-}
-.univo-pill--gold{background:var(--orange);color:var(--navy);}
-.univo-pill--teal{background:var(--teal);color:#fff;}
-.univo-pill--navy{background:var(--navy);color:#fff;}
-.univo-pill--white{background:#fff;color:var(--navy);}
-.topbar__link.is-active{background:var(--navy);color:#fff;}
 
 /* ---------- BARRA SUPERIOR ---------- */
 .topbar{
@@ -766,7 +769,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <a href="#portada" class="topbar__brand">
       <svg class="topbar__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
         <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.8"></circle>
-        <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+        <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
       </svg>
       <span class="topbar__text">
         <span class="topbar__name">Alex Workspace</span>
@@ -774,14 +777,14 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       </span>
     </a>
     <nav class="topbar__nav" aria-label="Secciones del manual"></nav>
-    <span class="topbar__tag">v3.0 · MMXXVI</span>
+    <span class="topbar__tag">V3.0 · MMXXVI</span>
   </div>
 </header>
 
 <section class="cover" id="portada">
   <div class="cover__inner">
     <span class="cover__tag">Identidad visual y verbal</span>
-    <h1 class="cover__title">Manual de <span class="univo-pill univo-pill--gold">marca</span></h1>
+    <h1 class="cover__title">Manual de <span class="brand-pill brand-pill--gold">marca</span></h1>
     <p class="cover__lead">
       Este documento reúne los criterios que sostienen la identidad de Alex Workspace: el símbolo, la paleta, la tipografía, la voz y los componentes con los que construimos cada página. Es la referencia única para diseñar, escribir y publicar.
     </p>
@@ -796,11 +799,11 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       </div>
       <div class="cover__meta-item">
         <span class="cover__meta-label">Lema</span>
-        <span class="cover__meta-value">No venimos a repetir, venimos a innovar.</span>
+        <span class="cover__meta-value">Claridad con criterio, sin repetir fórmulas.</span>
       </div>
       <div class="cover__meta-item">
         <span class="cover__meta-label">Versión</span>
-        <span class="cover__meta-value">3.0 · MMXXVI</span>
+        <span class="cover__meta-value">V3.0 · MMXXVI</span>
       </div>
     </div>
   </div>
@@ -809,7 +812,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section" id="marca">
   <div class="head">
     <span class="head__num">01 · La marca</span>
-    <h2 class="head__title">Qué es y qué <span class="univo-pill univo-pill--teal">sostiene</span></h2>
+    <h2 class="head__title">Qué es y qué <em>sostiene</em></h2>
     <p class="head__lead">Alex Workspace es un espacio personal. No es una agencia ni una fundación: es el lugar donde convergen las personas, las organizaciones y las ideas.</p>
   </div>
 
@@ -865,7 +868,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section section--gray" id="logotipo">
   <div class="head">
     <span class="head__num">02 · Logotipo</span>
-    <h2 class="head__title">El símbolo y su <span class="univo-pill univo-pill--teal">construcción</span></h2>
+    <h2 class="head__title">El símbolo y su <em>construcción</em></h2>
     <p class="head__lead">La marca gráfica es un círculo abierto con la letra A en su interior. El logotipo completo añade el nombre y el descriptor de origen. Ambos se usan juntos salvo en contextos donde el espacio es mínimo.</p>
   </div>
 
@@ -873,16 +876,16 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <div class="grid grid--3">
       <div class="logo-demo">
         <svg class="mark" viewBox="0 0 48 48" fill="none" aria-label="Símbolo Alex Workspace">
-          <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-          <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+          <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+          <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
         </svg>
         <span class="logo-demo__caption">Símbolo · navy</span>
       </div>
       <div class="logo-demo">
         <div class="lockup">
           <svg class="mark--sm" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:44px;height:44px;">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
           <span class="lockup__text">
             <span class="lockup__name">Alex Workspace</span>
@@ -894,8 +897,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div class="logo-demo logo-demo--purple">
         <div class="lockup">
           <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:44px;height:44px;">
-            <circle cx="24" cy="24" r="20" stroke="#F29A2E" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#F29A2E" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#F6B715" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#F6B715" text-anchor="middle">A</text>
           </svg>
           <span class="lockup__text">
             <span class="lockup__name" style="color:#fff;">Alex Workspace</span>
@@ -917,8 +920,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
           <div class="clearspace">
             <div class="clearspace__box">
               <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:56px;height:56px;">
-                <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-                <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+                <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+                <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
               </svg>
             </div>
           </div>
@@ -932,15 +935,15 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
         <div class="minsize" style="margin-top:1.25rem;">
           <div class="minsize__item">
             <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:64px;height:64px;">
-              <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-              <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+              <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+              <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
             </svg>
             <span class="minsize__label">Digital<br>64 px</span>
           </div>
           <div class="minsize__item">
             <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:40px;height:40px;">
-              <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-              <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+              <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+              <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
             </svg>
             <span class="minsize__label">Símbolo solo<br>32 px</span>
           </div>
@@ -962,8 +965,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div>
         <div class="misuse misuse-1">
           <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
         </div>
         <p class="misuse__label"><span>01</span>No rotar el símbolo.</p>
@@ -971,8 +974,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div>
         <div class="misuse misuse-2">
           <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
         </div>
         <p class="misuse__label"><span>02</span>No deformar ni estirar.</p>
@@ -980,8 +983,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div>
         <div class="misuse misuse-3">
           <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
         </div>
         <p class="misuse__label"><span>03</span>Sin sombras ni efectos.</p>
@@ -989,8 +992,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div>
         <div class="misuse misuse-4">
           <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
         </div>
         <p class="misuse__label"><span>04</span>No aplicar transparencias.</p>
@@ -998,8 +1001,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div>
         <div class="misuse misuse-5">
           <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
         </div>
         <p class="misuse__label"><span>05</span>No alterar los colores.</p>
@@ -1007,8 +1010,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div>
         <div class="misuse misuse-6">
           <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <circle cx="24" cy="24" r="20" stroke="#143F59" stroke-width="1.8"></circle>
-            <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#143F59" text-anchor="middle">A</text>
+            <circle cx="24" cy="24" r="20" stroke="#06315D" stroke-width="1.8"></circle>
+            <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#06315D" text-anchor="middle">A</text>
           </svg>
         </div>
         <p class="misuse__label"><span>06</span>No desenfocar ni pixelar.</p>
@@ -1020,7 +1023,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section" id="color">
   <div class="head">
     <span class="head__num">03 · Color</span>
-    <h2 class="head__title">La paleta y su <span class="univo-pill univo-pill--teal">proporción</span></h2>
+    <h2 class="head__title">La paleta y su <em>proporción</em></h2>
     <p class="head__lead">El navy es la base. El naranja y el dorado son los acentos que dan energía. El azul claro (teal soft) y el crema son fondos de descanso. El negro tinta nunca es negro puro.</p>
   </div>
 
@@ -1028,42 +1031,42 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <span class="card__eyebrow" style="display:block;margin-bottom:1rem;">Paleta principal</span>
     <div class="grid grid--4">
       <div class="swatch">
-        <div class="swatch__chip" style="background:#143F59;">
+        <div class="swatch__chip" style="background:#06315D;">
           <span class="swatch__chip-label" style="color:rgba(255,255,255,0.85);">Primario</span>
         </div>
         <div class="swatch__body">
-          <span class="swatch__name">Navy institucional</span>
-          <span class="swatch__hex">#143F59 · rgb(20,63,89)</span>
+          <span class="swatch__name">Navy v3</span>
+          <span class="swatch__hex">#06315D · rgb(6,49,93)</span>
           <span class="swatch__use">Color base de la marca. Fondos principales, titulares, enlaces activos.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#0D2F44;">
+        <div class="swatch__chip" style="background:#042240;">
           <span class="swatch__chip-label" style="color:rgba(255,255,255,0.85);">Profundo</span>
         </div>
         <div class="swatch__body">
           <span class="swatch__name">Navy profundo</span>
-          <span class="swatch__hex">#0D2F44 · rgb(13,47,68)</span>
+          <span class="swatch__hex">#042240 · rgb(4,34,64)</span>
           <span class="swatch__use">Bloques oscuros, contraste sobre fondos claros, pie de página.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#F29A2E;">
+        <div class="swatch__chip" style="background:#F6B715;">
           <span class="swatch__chip-label" style="color:rgba(14,10,26,0.7);">Acento 01</span>
         </div>
         <div class="swatch__body">
-          <span class="swatch__name">Naranja Alex</span>
-          <span class="swatch__hex">#F29A2E · rgb(242,154,46)</span>
+          <span class="swatch__name">Oro / Ámbar v3</span>
+          <span class="swatch__hex">#F6B715 · rgb(246,183,21)</span>
           <span class="swatch__use">Acento principal sobre navy. Enfatiza palabras clave en titulares.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#BF9445;">
+        <div class="swatch__chip" style="background:#0D9B9A;">
           <span class="swatch__chip-label" style="color:rgba(14,10,26,0.7);">Acento 02</span>
         </div>
         <div class="swatch__body">
-          <span class="swatch__name">Dorado</span>
-          <span class="swatch__hex">#BF9445 · rgb(191,148,69)</span>
+          <span class="swatch__name">Aqua / Teal v3</span>
+          <span class="swatch__hex">#0D9B9A · rgb(13,155,154)</span>
           <span class="swatch__use">Acento cálido. Tarjetas, estados hover de botones, contrapunto al naranja.</span>
         </div>
       </div>
@@ -1074,32 +1077,32 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <span class="card__eyebrow" style="display:block;margin-bottom:1rem;">Paleta secundaria</span>
     <div class="grid grid--4">
       <div class="swatch">
-        <div class="swatch__chip" style="background:#05A696;">
+        <div class="swatch__chip" style="background:#0D9B9A;">
           <span class="swatch__chip-label" style="color:rgba(255,255,255,0.85);">Acento 03</span>
         </div>
         <div class="swatch__body">
-          <span class="swatch__name">Teal (Verde azulado)</span>
-          <span class="swatch__hex">#05A696 · rgb(5,166,150)</span>
+          <span class="swatch__name">Aqua v3</span>
+          <span class="swatch__hex">#0D9B9A · rgb(13,155,154)</span>
           <span class="swatch__use">Color de acción secundaria. Enlaces, iconos y estados positivos.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#C8E6E1;">
+        <div class="swatch__chip" style="background:#C9E7E5;">
           <span class="swatch__chip-label" style="color:rgba(20,63,89,0.75);">Fondo</span>
         </div>
         <div class="swatch__body">
           <span class="swatch__name">Teal suave</span>
-          <span class="swatch__hex">#C8E6E1 · rgb(200,230,225)</span>
+          <span class="swatch__hex">#C9E7E5 · rgb(201,231,229)</span>
           <span class="swatch__use">Bloques de descanso. Fondo de secciones informativas.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#EAEAEA;">
+        <div class="swatch__chip" style="background:#ECEFF2;">
           <span class="swatch__chip-label" style="color:rgba(20,63,89,0.6);">Fondo</span>
         </div>
         <div class="swatch__body">
           <span class="swatch__name">Gris cálido</span>
-          <span class="swatch__hex">#EAEAEA · rgb(234,234,234)</span>
+          <span class="swatch__hex">#ECEFF2 · rgb(236,239,242)</span>
           <span class="swatch__use">Fondo alternativo cálido para bloques y tarjetas.</span>
         </div>
       </div>
@@ -1120,12 +1123,12 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <span class="card__eyebrow" style="display:block;margin-bottom:1rem;">Neutros</span>
     <div class="grid grid--4">
       <div class="swatch">
-        <div class="swatch__chip" style="background:#143F59;">
+        <div class="swatch__chip" style="background:#06315D;">
           <span class="swatch__chip-label" style="color:rgba(255,255,255,0.7);">Texto</span>
         </div>
         <div class="swatch__body">
-          <span class="swatch__name">Tinta Navy</span>
-          <span class="swatch__hex">#143F59 · rgb(20,63,89)</span>
+          <span class="swatch__name">Tinta Navy v3</span>
+          <span class="swatch__hex">#06315D · rgb(6,49,93)</span>
           <span class="swatch__use">Texto principal, botones oscuros.</span>
         </div>
       </div>
@@ -1134,28 +1137,28 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
           <span class="swatch__chip-label" style="color:rgba(255,255,255,0.7);">Texto</span>
         </div>
         <div class="swatch__body">
-          <span class="swatch__name">Tinta suave</span>
+          <span class="swatch__name">Pizarra v3</span>
           <span class="swatch__hex">#4A6B82 · rgb(74,107,130)</span>
           <span class="swatch__use">Texto secundario, descripciones, subtítulos.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#F2F2F2;border-bottom:1px solid #D5D5D5;">
+        <div class="swatch__chip" style="background:#F4F6F8;border-bottom:1px solid #D3DCE4;">
           <span class="swatch__chip-label" style="color:rgba(20,63,89,0.6);">Fondo</span>
         </div>
         <div class="swatch__body">
           <span class="swatch__name">Papel</span>
-          <span class="swatch__hex">#F2F2F2 · rgb(242,242,242)</span>
+          <span class="swatch__hex">#F4F6F8 · rgb(244,246,248)</span>
           <span class="swatch__use">Fondo general del sitio. Nunca blanco puro.</span>
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch__chip" style="background:#D5D5D5;">
+        <div class="swatch__chip" style="background:#D3DCE4;">
           <span class="swatch__chip-label" style="color:rgba(20,63,89,0.65);">Línea</span>
         </div>
         <div class="swatch__body">
           <span class="swatch__name">Línea</span>
-          <span class="swatch__hex">#D5D5D5 · rgb(213,213,213)</span>
+          <span class="swatch__hex">#D3DCE4 · rgb(211,220,228)</span>
           <span class="swatch__use">Bordes, separadores, retículas visibles.</span>
         </div>
       </div>
@@ -1170,18 +1173,18 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
         <p class="card__text">La regla es simple: el papel domina, el navy estructura, los acentos señalan. Si el naranja ocupa más de un tercio de la pantalla, algo está mal.</p>
       </div>
       <div class="proportion">
-        <div class="proportion__seg" style="flex:52;background:#F2F2F2;color:#143F59;border-right:1px solid #D5D5D5;">52%</div>
-        <div class="proportion__seg" style="flex:26;background:#143F59;">26%</div>
-        <div class="proportion__seg" style="flex:12;background:#0D2F44;">12%</div>
-        <div class="proportion__seg" style="flex:6;background:#F29A2E;color:#143F59;">6%</div>
-        <div class="proportion__seg" style="flex:4;background:#BF9445;">4%</div>
+        <div class="proportion__seg" style="flex:52;background:#F4F6F8;color:#06315D;border-right:1px solid #D3DCE4;">52%</div>
+        <div class="proportion__seg" style="flex:26;background:#06315D;">26%</div>
+        <div class="proportion__seg" style="flex:12;background:#042240;">12%</div>
+        <div class="proportion__seg" style="flex:6;background:#F6B715;color:#06315D;">6%</div>
+        <div class="proportion__seg" style="flex:4;background:#0D9B9A;">4%</div>
       </div>
       <div class="proportion__legend">
-        <span><i class="dot" style="background:#F2F2F2;border:1px solid #D5D5D5;"></i>Papel · 52%</span>
-        <span><i class="dot" style="background:#143F59;"></i>Navy · 26%</span>
-        <span><i class="dot" style="background:#0D2F44;"></i>Profundo · 12%</span>
-        <span><i class="dot" style="background:#F29A2E;"></i>Naranja · 6%</span>
-        <span><i class="dot" style="background:#BF9445;"></i>Dorado · 4%</span>
+        <span><i class="dot" style="background:#F4F6F8;border:1px solid #D3DCE4;"></i>Papel · 52%</span>
+        <span><i class="dot" style="background:#06315D;"></i>Navy · 26%</span>
+        <span><i class="dot" style="background:#042240;"></i>Profundo · 12%</span>
+        <span><i class="dot" style="background:#F6B715;"></i>Naranja · 6%</span>
+        <span><i class="dot" style="background:#0D9B9A;"></i>Aqua / Teal v3 · 4%</span>
       </div>
     </div>
   </div>
@@ -1189,34 +1192,34 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
   <div class="wrap" style="margin-top:2.5rem;">
     <span class="card__eyebrow" style="display:block;margin-bottom:1rem;">Combinaciones aprobadas</span>
     <div class="contrast-row">
-      <div class="contrast" style="background:#143F59;color:#fff;">
+      <div class="contrast" style="background:#06315D;color:#fff;">
         <span class="contrast__ratio">Contraste ≈ 7.4:1</span>
         <span class="contrast__text">Blanco sobre navy <span class="badge-ok">AA</span></span>
         <span class="contrast__ok">Combinación base para titulares y botones.</span>
       </div>
-      <div class="contrast" style="background:#F29A2E;color:#143F59;">
+      <div class="contrast" style="background:#F6B715;color:#06315D;">
         <span class="contrast__ratio">Contraste ≈ 12.6:1</span>
         <span class="contrast__text">Navy sobre naranja <span class="badge-ok">AAA</span></span>
         <span class="contrast__ok">Ideal para acentos con texto encima.</span>
       </div>
-      <div class="contrast" style="background:#BF9445;color:#fff;">
+      <div class="contrast" style="background:#0D9B9A;color:#fff;">
         <span class="contrast__ratio">Contraste ≈ 9.5:1</span>
         <span class="contrast__text">Blanco sobre dorado <span class="badge-ok">AAA</span></span>
         <span class="contrast__ok">Tarjetas y bloques cálidos.</span>
       </div>
-      <div class="contrast" style="background:#C8E6E1;color:#0D2F44;">
+      <div class="contrast" style="background:#C9E7E5;color:#042240;">
         <span class="contrast__ratio">Contraste ≈ 6.8:1</span>
         <span class="contrast__text">Profundo sobre teal <span class="badge-ok">AA</span></span>
         <span class="contrast__ok">Bloques informativos de descanso.</span>
       </div>
     </div>
     <div class="contrast-row" style="margin-top:1.1rem;">
-      <div class="contrast" style="background:#143F59;color:#F29A2E;">
+      <div class="contrast" style="background:#06315D;color:#F6B715;">
         <span class="contrast__ratio">Contraste ≈ 3.2:1</span>
         <span class="contrast__text">Naranja sobre navy</span>
         <span class="contrast__ok">Solo para palabras sueltas o elementos grandes, nunca párrafos.</span>
       </div>
-      <div class="contrast" style="background:#F2F2F2;color:#143F59;border:1px solid #D5D5D5;">
+      <div class="contrast" style="background:#F4F6F8;color:#06315D;border:1px solid #D3DCE4;">
         <span class="contrast__ratio">Contraste ≈ 17.2:1</span>
         <span class="contrast__text">Navy sobre papel <span class="badge-ok">AAA</span></span>
         <span class="contrast__ok">Lectura cómoda para textos largos.</span>
@@ -1228,21 +1231,21 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section section--gray" id="tipografia">
   <div class="head">
     <span class="head__num">04 · Tipografía</span>
-    <h2 class="head__title">Tres familias, una <span class="univo-pill univo-pill--teal">jerarquía</span></h2>
-    <p class="head__lead">Kumbh Sans es la única fuente para titulares y cuerpos de texto. IBM Plex Mono marca los datos. Caveat aparece solo en la firma.</p>
+    <h2 class="head__title">Tres familias, una <em>jerarquía</em></h2>
+    <p class="head__lead">Plus Jakarta Sans es la única fuente para titulares y cuerpos de texto. IBM Plex Mono marca los datos. Caveat aparece solo en la firma.</p>
   </div>
 
   <div class="wrap">
     <div class="grid grid--3">
       <div class="type-card">
         <div class="type-card__head">
-          <span class="type-card__family">Kumbh Sans</span>
+          <span class="type-card__family">Plus Jakarta Sans</span>
           <span class="type-card__role">Titulares · Interfaz</span>
         </div>
         <p class="type-card__specimen" style="font-family:var(--display);font-weight:800;">Aa Bb Cc 0123</p>
         <p class="type-card__meta">
           Familia principal. Se usa en titulares, cuerpo de texto, navegación y botones. Pesos disponibles: 300, 400, 500, 600, 700, 800, 900.<br><br>
-          <span style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;">--display / --ui · 'Kumbh Sans'</span>
+          <span style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;">--display / --ui · 'Plus Jakarta Sans'</span>
         </p>
       </div>
       <div class="type-card">
@@ -1261,7 +1264,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
           <span class="type-card__family" style="font-family:var(--script);font-weight:500;">Caveat</span>
           <span class="type-card__role">Firma · Acento</span>
         </div>
-        <p class="type-card__specimen" style="font-family:var(--script);font-weight:500;font-size:1.9rem;color:var(--navy);">No venimos a repetir</p>
+        <p class="type-card__specimen" style="font-family:var(--script);font-weight:500;font-size:1.9rem;color:var(--navy);">Claridad con criterio</p>
         <p class="type-card__meta">
           Uso exclusivo para la firma de marca y frases destacadas. Nunca en párrafos ni en navegación. Peso 500 por defecto.<br><br>
           <span style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.1em;">--script · 'Caveat'</span>
@@ -1321,7 +1324,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 
       <div class="scale-row" style="border-bottom:none;">
         <span class="scale-row__label">Firma</span>
-        <span class="scale-row__spec s-script">No venimos a repetir, venimos a innovar.</span>
+        <span class="scale-row__spec s-script">Claridad con criterio, sin repetir fórmulas.</span>
         <span class="scale-row__data">clamp(1.15rem, 2.2vw, 1.75rem)<br>500 · Caveat</span>
       </div>
     </div>
@@ -1331,7 +1334,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section" id="voz">
   <div class="head">
     <span class="head__num">05 · Voz y tono</span>
-    <h2 class="head__title">Cómo <span class="univo-pill univo-pill--teal">escribimos</span></h2>
+    <h2 class="head__title">Cómo <em>escribimos</em></h2>
     <p class="head__lead">Escribimos en primera persona, en español, sin adornos. Preferimos la frase corta y el dato concreto. Nunca vendemos humo: si algo no se puede probar, no se escribe.</p>
   </div>
 
@@ -1388,10 +1391,10 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div class="rblock-demo rblock-demo--lightblue">
         <span class="card__eyebrow" style="display:block;margin-bottom:0.9rem;">Lema de marca</span>
         <p style="font-family:var(--script);font-weight:500;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.2;color:var(--navy);">
-          «No venimos a repetir, venimos a innovar.»
+          «Claridad con criterio, sin repetir fórmulas.»
         </p>
         <p style="margin-top:1rem;font-family:var(--ui);font-size:0.95rem;line-height:1.6;max-width:60ch;opacity:0.8;">
-          El lema se usa una sola vez por página, siempre como cierre o como firma. Nunca en titulares principales ni en botones. Va en Caveat 500.
+          El lema se usa una sola vez por página, siempre como cierre o como firma. Nunca en titulares principales ni en botones. Va en Plus Jakarta Sans / Caveat.
         </p>
       </div>
     </div>
@@ -1401,7 +1404,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section section--gray" id="graficos">
   <div class="head">
     <span class="head__num">06 · Elementos gráficos</span>
-    <h2 class="head__title">Formas, radios e <span class="univo-pill univo-pill--teal">iconos</span></h2>
+    <h2 class="head__title">Formas, radios e <em>iconos</em></h2>
     <p class="head__lead">El sistema se apoya en tres formas básicas que se repiten en toda la interfaz: el círculo, el cuadrado redondeado y la píldora. Nada de esquinas rectas.</p>
   </div>
 
@@ -1409,28 +1412,28 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <span class="card__eyebrow" style="display:block;margin-bottom:1rem;">Formas contenedoras</span>
     <div class="shape-grid">
       <div>
-        <div class="shape shape--circle" style="background:#BF9445;color:#fff;">
+        <div class="shape shape--circle" style="background:#0D9B9A;color:#fff;">
           <span class="shape__num">01</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 012-2h12a2 2 0 012 2v14"></path><path d="M8 7h8M8 11h8M8 15h5"></path></svg>
         </div>
         <p class="shape__label">Círculo</p>
       </div>
       <div>
-        <div class="shape shape--square" style="background:#F29A2E;color:#143F59;">
+        <div class="shape shape--square" style="background:#F6B715;color:#06315D;">
           <span class="shape__num">02</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"></path><circle cx="12" cy="12" r="2.5"></circle></svg>
         </div>
         <p class="shape__label">Cuadrado redondeado</p>
       </div>
       <div>
-        <div class="shape shape--pill" style="background:#C8E6E1;color:#143F59;">
+        <div class="shape shape--pill" style="background:#C9E7E5;color:#06315D;">
           <span class="shape__num">03</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 21v-1a6 6 0 016-6h0a6 6 0 016 6v1"></path><circle cx="17" cy="9" r="2"></circle><path d="M15 21v-1a5 5 0 015-5h0a5 5 0 013 4"></path></svg>
         </div>
         <p class="shape__label">Píldora</p>
       </div>
       <div>
-        <div class="shape shape--circle" style="background:#143F59;color:#F29A2E;">
+        <div class="shape shape--circle" style="background:#06315D;color:#F6B715;">
           <span class="shape__num">04</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg>
         </div>
@@ -1447,15 +1450,15 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
         <p class="card__text" style="margin-top:0.7rem;">Las piezas del hero son contenedores verticales de 180 px de ancho con radios alternos y una numeración en mono. Se desplazan en bucle continuo y se pausan al pasar el cursor.</p>
       </div>
       <div class="tile-demo">
-        <div class="tile" style="background:#BF9445;border-radius:50%;height:190px;color:#fff;">
+        <div class="tile tile" style="background:#0D9B9A;border-radius:50%;height:190px;color:#fff;">
           <span class="tile__num">01</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 012-2h12a2 2 0 012 2v14"></path><path d="M8 7h8M8 11h8M8 15h5"></path></svg>
         </div>
-        <div class="tile" style="background:#F29A2E;border-radius:24px;height:230px;color:#143F59;">
+        <div class="tile" style="background:#F6B715;border-radius:24px;height:230px;color:#06315D;">
           <span class="tile__num">02</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-5 4-9 8-9-2 5-5 8-8 9z"></path><path d="M12 21c0-5-4-9-8-9 2 5 5 8 8 9z"></path><path d="M12 21V8"></path><circle cx="12" cy="4" r="2"></circle></svg>
         </div>
-        <div class="tile" style="background:#C8E6E1;border-radius:100px;height:205px;color:#143F59;">
+        <div class="tile" style="background:#C9E7E5;border-radius:100px;height:205px;color:#06315D;">
           <span class="tile__num">03</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"></path></svg>
         </div>
@@ -1519,7 +1522,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section" id="componentes">
   <div class="head">
     <span class="head__num">07 · Componentes</span>
-    <h2 class="head__title">Las piezas del <span class="univo-pill univo-pill--teal">sistema</span></h2>
+    <h2 class="head__title">Las piezas del <em>sistema</em></h2>
     <p class="head__lead">Cada componente tiene un comportamiento definido. Los botones rellenan con un círculo que crece desde abajo. Las tarjetas se elevan 5 px. Las etiquetas nunca cambian de forma.</p>
   </div>
 
@@ -1645,7 +1648,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section section--gray" id="aplicaciones">
   <div class="head">
     <span class="head__num">08 · Aplicaciones</span>
-    <h2 class="head__title">La marca en <span class="univo-pill univo-pill--teal">contexto</span></h2>
+    <h2 class="head__title">La marca en <em>contexto</em></h2>
     <p class="head__lead">Estos son los soportes donde la identidad se aplica con más frecuencia. Cada uno respeta las mismas reglas de color, tipografía y forma.</p>
   </div>
 
@@ -1655,8 +1658,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
         <div class="app-card__stage app-card__stage--purple">
           <div class="lockup">
             <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:40px;height:40px;">
-              <circle cx="24" cy="24" r="20" stroke="#F29A2E" stroke-width="1.8"></circle>
-              <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="#F29A2E" text-anchor="middle">A</text>
+              <circle cx="24" cy="24" r="20" stroke="#F6B715" stroke-width="1.8"></circle>
+              <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="#F6B715" text-anchor="middle">A</text>
             </svg>
             <span class="lockup__text">
               <span class="lockup__name" style="color:#fff;">Alex Workspace</span>
@@ -1675,7 +1678,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
           <div class="avatar-demo">
             <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
               <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.8"></circle>
-              <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+              <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
             </svg>
           </div>
         </div>
@@ -1731,12 +1734,12 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       <div class="app-card">
         <div class="app-card__stage app-card__stage--lightblue">
           <p style="font-family:var(--script);font-weight:500;font-size:1.15rem;color:var(--navy);text-align:center;line-height:1.3;">
-            No venimos a repetir,<br>venimos a innovar.
+            Claridad con criterio,<br>venimos a innovar.
           </p>
         </div>
         <div class="app-card__body">
           <span class="app-card__title">Firma de marca</span>
-          <span class="app-card__text">Caveat 500 en navy. Una sola vez por página.</span>
+          <span class="app-card__text">Plus Jakarta Sans / Caveat en navy. Una sola vez por página.</span>
         </div>
       </div>
     </div>
@@ -1746,7 +1749,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 <section class="section" id="checklist">
   <div class="head head--center">
     <span class="head__num">09 · Checklist</span>
-    <h2 class="head__title">Antes de <span class="univo-pill univo-pill--teal">publicar</span></h2>
+    <h2 class="head__title">Antes de <em>publicar</em></h2>
     <p class="head__lead">Nueve verificaciones rápidas. Si alguna falla, la pieza no sale.</p>
   </div>
 
@@ -1774,7 +1777,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
       </div>
       <div class="check-item">
         <span class="check-item__box">06</span>
-        <span class="check-item__text"><strong>El lema aparece una vez.</strong> «No venimos a repetir, venimos a innovar» no se repite ni se usa como titular.</span>
+        <span class="check-item__text"><strong>El lema aparece una vez.</strong> «Claridad con criterio, venimos a innovar» no se repite ni se usa como titular.</span>
       </div>
       <div class="check-item">
         <span class="check-item__box">07</span>
@@ -1793,7 +1796,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
 
   <div class="wrap" style="margin-top:3rem;">
     <div class="closing">
-      <h2 class="closing__title">Cada página es la marca <span class="univo-pill univo-pill--gold">completa</span></h2>
+      <h2 class="closing__title">Cada página es la marca <em>completa</em></h2>
       <p class="closing__text">Este manual no es un catálogo cerrado. Es un punto de partida con criterio. Cuando dudes, vuelve a la idea original: espacio personal entre las personas, las organizaciones y las ideas.</p>
     </div>
   </div>
@@ -1804,15 +1807,15 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
     <div class="foot__brand">
       <svg class="foot__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
         <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.8"></circle>
-        <text x="24" y="31" font-family="Plus Jakarta Sans, Kumbh Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+        <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
       </svg>
       <div>
         <span class="foot__name">Alex Workspace</span>
         <span class="foot__sub">El Salvador · MMXXVI</span>
       </div>
     </div>
-    <span class="foot__sig">No venimos a repetir, venimos a innovar.</span>
-    <span class="foot__meta">Manual de marca · v3.0 · © <span id="year"></span></span>
+    <span class="foot__sig">Claridad con criterio, sin repetir fórmulas.</span>
+    <span class="foot__meta">Manual de marca · V3.0 · © <span id="year"></span></span>
   </div>
 </footer>
 
@@ -1823,33 +1826,27 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;}
   if (y) y.textContent = new Date().getFullYear();
 
   var nav = document.querySelector('.topbar__nav');
-  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
-  if (nav && sections.length) {
-    var links = sections.map(function(sec){
-      var numEl = sec.querySelector('.head__num');
-      var raw = numEl ? numEl.textContent.trim() : sec.id;
-      var label = raw.replace(/^\d+\s*·\s*/, '');
+  var sections = document.querySelectorAll('section[id]');
+  if (nav && sections.length && !nav.children.length) {
+    var labels = {
+      marca: 'Marca',
+      logotipo: 'Logotipo',
+      color: 'Color',
+      tipografia: 'Tipografía',
+      voz: 'Voz',
+      graficos: 'Gráficos',
+      componentes: 'Componentes',
+      aplicaciones: 'Aplicaciones',
+      checklist: 'Checklist'
+    };
+    sections.forEach(function(sec){
+      var id = sec.id;
       var a = document.createElement('a');
-      a.href = '#' + sec.id;
       a.className = 'topbar__link';
-      a.textContent = label;
+      a.href = '#' + id;
+      a.textContent = labels[id] || id;
       nav.appendChild(a);
-      return { id: sec.id, el: a };
     });
-
-    function syncActive(){
-      var scrollPos = window.scrollY + 140;
-      var currentId = sections[0].id;
-      for (var i = 0; i < sections.length; i++) {
-        if (sections[i].offsetTop <= scrollPos) currentId = sections[i].id;
-      }
-      links.forEach(function(item){
-        if (item.id === currentId) item.el.classList.add('is-active');
-        else item.el.classList.remove('is-active');
-      });
-    }
-    window.addEventListener('scroll', syncActive, { passive: true });
-    syncActive();
   }
 })();
 </script>
