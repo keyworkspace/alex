@@ -5,9 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Unidad de Becas · Alex Workspace</title>
 <meta name="description" content="Becas nacionales e internacionales, requisitos, calendario y errores comunes. Curada desde la experiencia real de un estudiante salvadoreño." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23143F59'/%3E%3Ctext x='50' y='52' font-family='Inter, sans-serif' font-size='62' font-weight='800' fill='%23F29A2E' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="../styles.css" />
 <script src="../layout.js?v=2"></script>
+<style>
+  /* Ajustes locales @univo (coherentes con las demás páginas, sin invadir styles.css) */
+  .univo-pill {
+    display: inline-block;
+    padding: 0.08em 0.36em 0.14em;
+    margin: 0 0.06em;
+    border-radius: 0.28em;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.05;
+    vertical-align: baseline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .univo-pill--white { background: #FFFFFF; color: #06315D; box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16); }
+  .univo-pill--navy  { background: #06315D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18); }
+  .univo-pill--aqua  { background: #0D9B9A; color: #FFFFFF; box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22); }
+  .univo-pill--gold  { background: #F6B715; color: #06315D; box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22); }
+
+  .page-portada { position: relative; overflow: hidden; }
+  .page-portada__ribbon {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 82px;
+    z-index: 3;
+    pointer-events: none;
+  }
+</style>
 </head>
 <body>
 
@@ -15,7 +46,7 @@
   <div class="loader__inner">
     <svg class="loader__mark" viewBox="0 0 48 48" fill="none">
       <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.6"/>
-      <text x="24" y="31" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+      <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
     </svg>
     <div class="loader__bar"><div class="loader__bar-fill"></div></div>
   </div>
@@ -40,11 +71,33 @@
     <div class="page-portada__overlay" aria-hidden="true"></div>
     <div class="page-portada__contenido">
       <span class="page-portada__tag">Unidad de Becas</span>
-      <h1 class="page-portada__titulo">Encontrar la beca <em>correcta</em></h1>
+      <h1 class="page-portada__titulo">Encontrar la beca <span class="univo-pill univo-pill--gold">correcta</span></h1>
       <p class="page-portada__lead">
         Un solo lugar para entender qué becas existen, cómo se aplican y en qué momento del año conviene postular. Curado desde la experiencia real de un estudiante que ya está becado.
       </p>
     </div>
+
+    <!-- Patrón de onda propio de "unidad-de-becas": onda simétrica en aqua con trazo dorado sutil -->
+    <svg class="page-portada__ribbon" viewBox="0 0 1440 82" preserveAspectRatio="none" aria-hidden="true">
+      <path
+        d="M -20 50 C 160 18, 300 72, 480 42 C 620 18, 680 62, 720 62 C 760 62, 820 18, 960 42 C 1140 72, 1280 18, 1460 50"
+        fill="none"
+        stroke="#0D9B9A"
+        stroke-width="6.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        vector-effect="non-scaling-stroke"
+      />
+      <path
+        d="M 220 70 Q 720 58 1220 70"
+        fill="none"
+        stroke="#F6B715"
+        stroke-width="2"
+        stroke-linecap="round"
+        opacity="0.55"
+        vector-effect="non-scaling-stroke"
+      />
+    </svg>
   </div>
 
   <div class="rblock" style="margin-top:1.25rem;">
@@ -52,7 +105,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.7;">Intro</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Por qué existe esta <em>unidad</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Por qué existe esta <span class="univo-pill univo-pill--navy">unidad</span></h2>
           <p class="rblock__text">
             Buscar becas es confuso. Cada institución tiene su propio sitio, su propio formulario, sus propias fechas. La información está dispersa y muchas veces se publica a última hora.
           </p>
@@ -79,7 +132,7 @@
 
   <section class="dif-section" id="convocatorias">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Convocatorias <span class="circled">activas</span></h2>
+      <h2 class="dif-title">Convocatorias <span class="univo-pill univo-pill--aqua">activas</span></h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:62ch;margin-left:auto;margin-right:auto;">
         Cada beca tiene su propia ficha con requisitos, fechas, documentos y canales oficiales.
       </p>
@@ -171,7 +224,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.7;color:var(--teal);">Metodología</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Cómo se usa esta <em>unidad</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Cómo se usa esta <span class="univo-pill univo-pill--gold">unidad</span></h2>
           <p class="rblock__text">
             La postulación a una beca tiene cuatro pasos. La mayoría de rechazos ocurren en el primero y en el tercero, no en el segundo.
           </p>
@@ -200,7 +253,7 @@
 
   <section class="dif-section" id="tipos">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Cuatro tipos de <span class="circled">beca</span></h2>
+      <h2 class="dif-title">Cuatro tipos de <span class="univo-pill univo-pill--navy">beca</span></h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:62ch;margin-left:auto;margin-right:auto;">
         Cada tipo tiene requisitos, tiempos y formatos distintos. Mezclarlos sin entenderlos es el primer error.
       </p>
@@ -267,7 +320,7 @@
 
   <section class="dif-section" style="padding-top:1rem;">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Programas que vale la pena <span class="circled">conocer</span></h2>
+      <h2 class="dif-title">Programas que vale la pena <span class="univo-pill univo-pill--aqua">conocer</span></h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:62ch;margin-left:auto;margin-right:auto;">
         Seis programas reales que un estudiante salvadoreño puede considerar.
       </p>
@@ -383,7 +436,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.85;color:#fff;">Documentación</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;color:#fff;">Lo que casi siempre se <em style="color:#fff;">pide</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;color:#fff;">Lo que casi siempre se <span class="univo-pill univo-pill--white">pide</span></h2>
           <p class="rblock__text" style="color:rgba(255,255,255,0.92);">
             No todas las becas piden lo mismo, pero la mayoría pide una combinación de estos documentos. Tenerlos listos por adelantado ahorra semanas.
           </p>
@@ -415,7 +468,7 @@
 
   <section class="dif-section" id="calendario">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Calendario del <span class="circled">año</span></h2>
+      <h2 class="dif-title">Calendario del <span class="univo-pill univo-pill--gold">año</span></h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:62ch;margin-left:auto;margin-right:auto;">
         Las fechas exactas cambian cada año. Lo que se mantiene es el ritmo: qué tipo de convocatoria suele abrir en cada trimestre.
       </p>
@@ -489,7 +542,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.7;color:var(--orange);">Errores comunes</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Lo que suele <em style="color:var(--orange);">descalificar</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Lo que suele <span class="univo-pill univo-pill--gold">descalificar</span></h2>
           <p class="rblock__text">
             La mayoría de postulaciones rechazadas no fallan por falta de méritos. Fallan por detalles evitables.
           </p>
@@ -518,7 +571,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.7;">Nota importante</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Qué es y qué no es esta <em>unidad</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Qué es y qué no es esta <span class="univo-pill univo-pill--navy">unidad</span></h2>
           <p class="rblock__text">
             Esta unidad no es un intermediario. No gestiona postulaciones, no cobra por aplicar, no representa a ninguna institución. Es una guía curada y actualizada a mano.
           </p>
@@ -552,7 +605,7 @@
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">¿Tienes una beca en la <em>mira</em>?</h2>
+        <h2 class="final-cta__title">¿Tienes una beca en la <span class="univo-pill univo-pill--white">mira</span>?</h2>
         <p class="final-cta__text">Si estás evaluando alguna convocatoria o quieres saber si tu perfil califica, escríbeme directamente.</p>
         <a class="btn-big btn-big--light" href="../contacto.html">
           <span class="btn-big__label">
