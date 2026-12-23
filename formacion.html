@@ -1,23 +1,62 @@
+
+
+
+
+Alexander Hernández Hernández
+
+
+formacion
+
+Exportar
+
 <!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Formación · Alex Workspace</title>
-<meta name="description" content="Educación formal, certificaciones y formación continua." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23143F59'/%3E%3Ctext x='50' y='52' font-family='Inter, sans-serif' font-size='62' font-weight='800' fill='%23F29A2E' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<meta name="description" content="Licenciatura en Psicología en UNIVO, certificaciones verificables e idiomas." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="cuenta-regresiva.css" />
 <script src="layout.js?v=7"></script>
 
-<!-- CSS crítico de la cuenta regresiva · se aplica antes que cuenta-regresiva.css.
-     Evita que el bloque revelado aparezca antes de tiempo si el CSS externo tarda. -->
+<!-- CSS crítico de la cuenta regresiva + ajustes locales @univo -->
 <style>
   .cuenta__reveal { display: none; }
   .cuenta[data-state="revealed"] .cuenta__reveal { display: block; }
   .cuenta[data-state="revealed"] .cuenta__head,
   .cuenta[data-state="revealed"] .cuenta__grid,
   .cuenta[data-state="revealed"] .cuenta__foot { display: none; }
+
+  .univo-pill {
+    display: inline-block;
+    padding: 0.08em 0.36em 0.14em;
+    margin: 0 0.06em;
+    border-radius: 0.28em;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.05;
+    vertical-align: baseline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .univo-pill--white { background: #FFFFFF; color: #06315D; box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16); }
+  .univo-pill--navy  { background: #06315D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18); }
+  .univo-pill--aqua  { background: #0D9B9A; color: #FFFFFF; box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22); }
+  .univo-pill--gold  { background: #F6B715; color: #06315D; box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22); }
+
+  .page-portada { position: relative; overflow: hidden; }
+  .page-portada__ribbon {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 3;
+    pointer-events: none;
+  }
 </style>
 </head>
 <body>
@@ -26,7 +65,7 @@
   <div class="loader__inner">
     <svg class="loader__mark" viewBox="0 0 48 48" fill="none">
       <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.6"/>
-      <text x="24" y="31" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+      <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
     </svg>
     <div class="loader__bar"><div class="loader__bar-fill"></div></div>
   </div>
@@ -50,27 +89,45 @@
     </svg>
     <div class="page-portada__overlay" aria-hidden="true"></div>
     <div class="page-portada__contenido">
-      <span class="page-portada__tag">Formación Continua</span>
-      <h1 class="page-portada__titulo">Lo que he <em>aprendido</em></h1>
+      <h1 class="page-portada__titulo">Lo que he <span class="univo-pill univo-pill--gold">aprendido</span></h1>
       <p class="page-portada__lead">
-        Educación formal, certificaciones verificables y aprendizaje continuo. Todo lo que aparece aquí tiene evidencia: credencial, certificado o institución.
+        Licenciatura en Psicología en UNIVO, certificaciones verificables y formación continua.
       </p>
     </div>
+
+    <!-- Patrón de ondas agua propio de "formacion": onda escalonada con lazo invertido y trazo fino aqua -->
+    <svg class="page-portada__ribbon" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path
+        d="M 18 44 C 190 74, 340 24, 520 56 C 600 70, 650 68, 695 52 C 735 38, 725 14, 760 16 C 795 18, 785 68, 875 62 C 1060 50, 1245 28, 1422 58"
+        fill="none"
+        stroke="#0D9B9A"
+        stroke-width="6.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        vector-effect="non-scaling-stroke"
+      />
+      <path
+        d="M 28 66 C 240 62, 460 72, 690 68"
+        fill="none"
+        stroke="#00C7C2"
+        stroke-width="2"
+        stroke-linecap="round"
+        opacity="0.55"
+        vector-effect="non-scaling-stroke"
+      />
+    </svg>
   </div>
 
   <!-- ============================================================
-       PRÓXIMAMENTE · cuenta regresiva con reveal
-       Cambia data-cuenta-target por la fecha real en la que quieres
-       que se muestre el mensaje. Formato ISO: YYYY-MM-DDTHH:MM:SS
+       ETAPA ACTUAL · cuenta regresiva con reveal (objetivo ya cumplido)
        ============================================================ -->
   <div class="rblock" style="margin-top:1.25rem;">
     <div class="rblock__inner rblock--purple reveal">
       <div class="rblock__grid">
         <div>
-          <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.75;color:var(--orange);">Próximamente · Ciclo 2027</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Lo que se <em>viene</em></h2>
+          <h2 class="rblock__title">Etapa <span class="univo-pill univo-pill--gold">actual</span></h2>
           <p class="rblock__text" style="font-size:1.05rem;opacity:1;">
-            La siguiente etapa ya tiene dirección, nombre y fecha. Cuando la cuenta llegue a cero, todo se va a saber.
+            Ciclo 2027 en marcha: Licenciatura en Psicología en la Universidad de Oriente (UNIVO).
           </p>
 
           <div class="cuenta" data-cuenta-target="2026-12-02T00:00:00" data-state="counting">
@@ -98,17 +155,16 @@
 
             <p class="cuenta__foot" data-cuenta-foot>Cuenta regresiva hasta la siguiente etapa.</p>
 
-            <!-- Bloque que se muestra cuando la cuenta llega a 0 -->
             <div class="cuenta__reveal">
-              <span class="cuenta__reveal-label">Etapa revelada</span>
-              <h3 class="cuenta__reveal-title">Voy a estudiar <em>Psicología</em> en UNIVO</h3>
+              <span class="cuenta__reveal-label">Etapa activa</span>
+              <h3 class="cuenta__reveal-title">Licenciatura en <em>Psicología</em> · UNIVO</h3>
               <p class="cuenta__reveal-text">
-                La siguiente etapa empieza en la <strong>Universidad de Oriente</strong>, en el ciclo 2027. Psicología desde la base formal, con el mismo criterio con el que he construido todo lo demás: comprender a las personas, ordenar con estructura, crear cosas que funcionen.
+                Formación universitaria en la <strong>Universidad de Oriente</strong> (Ciclo 2027), enfocada en comprensión humana, evaluación y criterio ético.
               </p>
               <div class="cuenta__reveal-actions">
-                <a class="btn-big btn-big--light" href="filosofia.html">
+                <a class="btn-big btn-big--light" href="sobre-mi.html">
                   <span class="btn-big__label">
-                    Ver filosofía
+                    Sobre mí
                     <span class="btn-big__arrow" aria-hidden="true">→</span>
                   </span>
                 </a>
@@ -141,20 +197,15 @@
     <div class="rblock__inner rblock--lightblue reveal">
       <div class="rblock__grid">
         <div>
-          <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;">01 · Educación formal</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Trayectoria <em>académica</em></h2>
-          <ul style="margin-top:1rem;display:flex;flex-direction:column;gap:0.9rem;font-size:0.98rem;">
+          <h2 class="rblock__title">Trayectoria <span class="univo-pill univo-pill--navy">académica</span></h2>
+          <ul style="margin-top:1rem;display:flex;flex-direction:column;gap:0.95rem;font-size:0.98rem;">
             <li>
-              <p style="font-weight:700;font-size:1.05rem;">Instituto de Yamabal</p>
-              <p style="opacity:0.75;font-size:0.88rem;">Bachillerato Técnico Vocacional en Administración Contable · 2023 – Actualidad</p>
+              <p style="font-weight:700;font-size:1.05rem;">Universidad de Oriente (UNIVO)</p>
+              <p style="opacity:0.75;font-size:0.88rem;">Licenciatura en Psicología · Etapa actual (Ciclo 2027)</p>
             </li>
             <li>
-              <p style="font-weight:700;font-size:1.05rem;">Programa Oportunidades · Fundación Gloria Kriete</p>
-              <p style="opacity:0.75;font-size:0.88rem;">Complemento académico profesional · 2025 – Actualidad</p>
-            </li>
-            <li>
-              <p style="font-weight:700;font-size:1.05rem;">Liceo Cristiano Reverendo Juan Bueno</p>
-              <p style="opacity:0.75;font-size:0.88rem;">Educación básica · 2013 – 2023</p>
+              <p style="font-weight:700;font-size:1.05rem;">Formación previa y base escolar</p>
+              <p style="opacity:0.75;font-size:0.88rem;">Educación básica y bachillerato completados como antecedente académico</p>
             </li>
           </ul>
         </div>
@@ -173,9 +224,9 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Certificaciones <span class="circled">verificables</span></h2>
+      <h2 class="dif-title">Certificaciones <span class="univo-pill univo-pill--aqua">verificables</span></h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.7;max-width:60ch;margin-left:auto;margin-right:auto;">
-        Cada una con institución, fecha y credencial cuando aplica.
+        Credenciales complementarias en IA, comunicación, liderazgo y gestión.
       </p>
     </header>
 
@@ -183,9 +234,9 @@
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--papaya reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">01 · Google · ago. 2025</span>
+            <span class="dif-card__eyebrow">Google · ago. 2025</span>
             <h3 class="dif-card__title">Domina la IA con Gemini</h3>
-            <p class="dif-card__desc">Prompting, uso de IA generativa y herramientas de Google para trabajo profesional.</p>
+            <p class="dif-card__desc">Prompting, uso de IA generativa y herramientas de Google aplicadas al estudio.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
@@ -194,9 +245,9 @@
 
         <article class="dif-card dif-card--purple reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">02 · Platzi · mar. 2026</span>
-            <h3 class="dif-card__title">Curso de Emprendimiento para Jóvenes</h3>
-            <p class="dif-card__desc">Modelos de negocio, autonomía y gestión inicial de proyectos emprendedores.</p>
+            <span class="dif-card__eyebrow">Platzi · mar. 2026</span>
+            <h3 class="dif-card__title">Emprendimiento para Jóvenes</h3>
+            <p class="dif-card__desc">Modelos de negocio, autonomía y gestión inicial de iniciativas.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
@@ -207,9 +258,9 @@
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--yellow reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">03 · Platzi · dic. 2025</span>
-            <h3 class="dif-card__title">Curso de Reclutamiento de Talento</h3>
-            <p class="dif-card__desc">Análisis competitivo, entrevistas por competencias y gestión del talento humano.</p>
+            <span class="dif-card__eyebrow">Platzi · dic. 2025</span>
+            <h3 class="dif-card__title">Reclutamiento de Talento</h3>
+            <p class="dif-card__desc">Entrevistas por competencias, análisis de perfiles y dinámica organizacional.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-cert"/></svg></div>
@@ -218,9 +269,9 @@
 
         <article class="dif-card dif-card--lightblue reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">04 · Platzi · dic. 2025</span>
-            <h3 class="dif-card__title">Optimización de LinkedIn para Empresas y Startups</h3>
-            <p class="dif-card__desc">Presencia digital profesional, marca personal y comunicación en LinkedIn.</p>
+            <span class="dif-card__eyebrow">Platzi · dic. 2025</span>
+            <h3 class="dif-card__title">Optimización de LinkedIn</h3>
+            <p class="dif-card__desc">Presencia profesional, marca personal y redacción en entornos digitales.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-cert"/></svg></div>
@@ -231,9 +282,9 @@
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--deep reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">05 · Canva · oct. 2025</span>
+            <span class="dif-card__eyebrow">Canva · oct. 2025</span>
             <h3 class="dif-card__title">Fundamentos para docentes</h3>
-            <p class="dif-card__desc">Diseño pedagógico, personalización de plantillas y uso de IA para la enseñanza.</p>
+            <p class="dif-card__desc">Diseño pedagógico, materiales visuales y apoyo educativo con IA.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-book"/></svg></div>
@@ -242,9 +293,9 @@
 
         <article class="dif-card dif-card--cream reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">06 · CREO El Salvador · abr. 2025</span>
+            <span class="dif-card__eyebrow">CREO El Salvador · abr. 2025</span>
             <h3 class="dif-card__title">Liderazgo Ciudadano</h3>
-            <p class="dif-card__desc">Responsabilidad social, gestión de proyectos comunitarios y liderazgo juvenil.</p>
+            <p class="dif-card__desc">Responsabilidad social, proyectos comunitarios y participación juvenil.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
@@ -255,9 +306,9 @@
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--purple reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">07 · Aflatoun International · abr. 2025</span>
+            <span class="dif-card__eyebrow">Aflatoun International · abr. 2025</span>
             <h3 class="dif-card__title">Gestión de Proyectos</h3>
-            <p class="dif-card__desc">Metodologías de gestión, planificación y herramientas de productividad.</p>
+            <p class="dif-card__desc">Planificación, seguimiento de metas y organización de equipos.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-compass"/></svg></div>
@@ -266,9 +317,9 @@
 
         <article class="dif-card dif-card--papaya reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">08 · Fundación Carlos Slim · feb. 2025</span>
-            <h3 class="dif-card__title">Grammatica por todas partes</h3>
-            <p class="dif-card__desc">Gramática y ortografía aplicada al español profesional.</p>
+            <span class="dif-card__eyebrow">Fundación Carlos Slim · feb. 2025</span>
+            <h3 class="dif-card__title">Gramática por todas partes</h3>
+            <p class="dif-card__desc">Normativa, claridad redaccional y precisión en español.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-book"/></svg></div>
@@ -282,16 +333,15 @@
     <div class="rblock__inner rblock--dark reveal">
       <div class="rblock__grid">
         <div>
-          <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;color:var(--yellow);">02 · Idiomas</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Idiomas que <em>hablo</em></h2>
+          <h2 class="rblock__title">Idiomas que <span class="univo-pill univo-pill--gold">hablo</span></h2>
           <div style="margin-top:1.25rem;display:flex;flex-direction:column;gap:1rem;">
             <div>
               <p style="font-weight:800;font-size:1.15rem;">Español</p>
-              <p style="opacity:0.7;font-size:0.88rem;">Competencia bilingüe o nativa</p>
+              <p style="opacity:0.7;font-size:0.88rem;">Competencia nativa</p>
             </div>
             <div>
               <p style="font-weight:800;font-size:1.15rem;">Inglés</p>
-              <p style="opacity:0.7;font-size:0.88rem;">Competencia básica · Duolingo Score 60 · en formación continua</p>
+              <p style="opacity:0.7;font-size:0.88rem;">Nivel básico · Duolingo Score 60 · en formación continua</p>
             </div>
           </div>
         </div>
@@ -314,8 +364,8 @@
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">¿Coincidimos en algo de <em>esto</em>?</h2>
-        <p class="final-cta__text">Disponible para conversar sobre formación, proyectos o colaboraciones.</p>
+        <h2 class="final-cta__title">¿Coincidimos en algo de <span class="univo-pill univo-pill--white">esto</span>?</h2>
+        <p class="final-cta__text">Disponible para conversar sobre formación, lecturas o colaboraciones.</p>
         <a class="btn-big btn-big--light" href="contacto.html">
           <span class="btn-big__label">
             Ir a contacto
