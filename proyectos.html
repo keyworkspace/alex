@@ -4,10 +4,41 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Proyectos · Alex Workspace</title>
-<meta name="description" content="Windsor, The New Key y SIGES. Los proyectos activos de Alexander Hernández." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23143F59'/%3E%3Ctext x='50' y='52' font-family='Inter, sans-serif' font-size='62' font-weight='800' fill='%23F29A2E' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<meta name="description" content="Portafolio de proyectos de Alexander Hernández: iniciativas anteriores, plataformas y trabajos académicos." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
 <script src="layout.js?v=7"></script>
+<style>
+  /* Ajustes locales @univo (coherentes con las demás páginas, sin invadir styles.css) */
+  .univo-pill {
+    display: inline-block;
+    padding: 0.08em 0.36em 0.14em;
+    margin: 0 0.06em;
+    border-radius: 0.28em;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.05;
+    vertical-align: baseline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .univo-pill--white { background: #FFFFFF; color: #06315D; box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16); }
+  .univo-pill--navy  { background: #06315D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18); }
+  .univo-pill--aqua  { background: #0D9B9A; color: #FFFFFF; box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22); }
+  .univo-pill--gold  { background: #F6B715; color: #06315D; box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22); }
+
+  .page-portada { position: relative; overflow: hidden; }
+  .page-portada__ribbon {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 82px;
+    z-index: 3;
+    pointer-events: none;
+  }
+</style>
 </head>
 <body>
 
@@ -15,7 +46,7 @@
   <div class="loader__inner">
     <svg class="loader__mark" viewBox="0 0 48 48" fill="none">
       <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.6"/>
-      <text x="24" y="31" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+      <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
     </svg>
     <div class="loader__bar"><div class="loader__bar-fill"></div></div>
   </div>
@@ -40,18 +71,40 @@
     <div class="page-portada__overlay" aria-hidden="true"></div>
     <div class="page-portada__contenido">
       <span class="page-portada__tag">Proyectos</span>
-      <h1 class="page-portada__titulo">Lo que <em>administro</em></h1>
+      <h1 class="page-portada__titulo">Archivo de <span class="univo-pill univo-pill--gold">proyectos</span></h1>
       <p class="page-portada__lead">
-        Proyectos activos, una plataforma interna y dos trabajos académicos. Algunos operan, otros están en desarrollo.
+        Iniciativas, plataformas y trabajos desarrollados que hoy funcionan como portafolio verificable. Ninguno está en operación activa actualmente.
       </p>
     </div>
+
+    <!-- Patrón de ondas agua propio de "proyectos": doble curva con lazo lateral y acento dorado -->
+    <svg class="page-portada__ribbon" viewBox="0 0 1440 82" preserveAspectRatio="none" aria-hidden="true">
+      <path
+        d="M 16 54 C 210 22, 370 72, 540 36 C 585 26, 595 66, 635 64 C 675 62, 668 18, 735 28 C 940 58, 1185 26, 1424 52"
+        fill="none"
+        stroke="#0D9B9A"
+        stroke-width="6.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        vector-effect="non-scaling-stroke"
+      />
+      <path
+        d="M 160 70 Q 720 56 1280 70"
+        fill="none"
+        stroke="#F6B715"
+        stroke-width="2"
+        stroke-linecap="round"
+        opacity="0.55"
+        vector-effect="non-scaling-stroke"
+      />
+    </svg>
   </div>
 
   <section class="dif-section" style="padding-top:2rem;">
     <header class="dif-head reveal">
-      <h2 class="dif-title">En <span class="circled">operación</span></h2>
-      <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:60ch;margin-left:auto;margin-right:auto;">
-        Los que están activos hoy, con trabajo real.
+      <h2 class="dif-title">Archivo y <span class="univo-pill univo-pill--aqua">portafolio</span></h2>
+      <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:64ch;margin-left:auto;margin-right:auto;">
+        Etapa cerrada en operación, pero vigente como muestra de criterio, sistemas y ejecución. Incluye iniciativas previas y trabajos académicos.
       </p>
     </header>
 
@@ -59,9 +112,9 @@
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--papaya reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">01 · Producción audiovisual</span>
+            <span class="dif-card__eyebrow">01 · Producción audiovisual · Etapa anterior</span>
             <h3 class="dif-card__title">Heliot Media</h3>
-            <p class="dif-card__desc">Producción audiovisual para clientes reales. Equipo activo, trabajo en marcha, ingresos por servicios.</p>
+            <p class="dif-card__desc">Producción audiovisual para clientes. Coordinación de equipo, entregas reales y flujo de servicios; hoy parte del archivo.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-spark"/></svg></div>
@@ -70,30 +123,22 @@
 
         <article class="dif-card dif-card--yellow reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">02 · Solo interno</span>
+            <span class="dif-card__eyebrow">02 · Plataforma interna · Archivo</span>
             <h3 class="dif-card__title">SIGES</h3>
-            <p class="dif-card__desc">Plataforma interna de gestión estratégica. El equipo de Heliot la usa a diario para reservas, clientes, pagos y tareas.</p>
+            <p class="dif-card__desc">Plataforma interna de gestión estratégica diseñada para reservas, clientes, pagos y tareas del equipo de Heliot.</p>
           </div>
           <div class="dif-card__bottom">
             <div class="dif-card__icon"><svg><use href="#ic-compass"/></svg></div>
           </div>
         </article>
       </div>
-    </div>
-  </section>
 
-  <section class="dif-section" style="padding-top:1rem;">
-    <header class="dif-head reveal">
-      <h2 class="dif-title">Proyectos <span class="circled">activos</span></h2>
-    </header>
-
-    <div class="dif-grid">
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--cream reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">03 · Windsor</span>
+            <span class="dif-card__eyebrow">03 · Windsor · Etapa anterior</span>
             <h3 class="dif-card__title">Servicios digitales</h3>
-            <p class="dif-card__desc">Estrategia, diseño y tecnología para emprendedores que quieren construir con propósito.</p>
+            <p class="dif-card__desc">Propuesta de estrategia, diseño y tecnología para emprendedores. Conservada como referencia de portafolio.</p>
           </div>
           <div class="dif-card__bottom">
             <a class="dif-cta" href="https://keyworkspace.github.io/windsor/" target="_blank" rel="noopener">
@@ -106,9 +151,9 @@
 
         <article class="dif-card dif-card--purple reveal">
           <div class="dif-card__head">
-            <span class="dif-card__eyebrow">04 · The New Key</span>
+            <span class="dif-card__eyebrow">04 · The New Key · Etapa anterior</span>
             <h3 class="dif-card__title">Blog editorial</h3>
-            <p class="dif-card__desc">Espacio editorial para pensar en voz alta sobre actualidad, sociedad, tecnología y cultura.</p>
+            <p class="dif-card__desc">Espacio editorial sobre actualidad, sociedad, tecnología y cultura, documentado como parte del recorrido.</p>
           </div>
           <div class="dif-card__bottom">
             <a class="dif-cta" href="https://the-newkey.blogspot.com/" target="_blank" rel="noopener">
@@ -119,18 +164,7 @@
           </div>
         </article>
       </div>
-    </div>
-  </section>
 
-  <section class="dif-section" style="padding-top:1rem;">
-    <header class="dif-head reveal">
-      <h2 class="dif-title">Proyectos <span class="circled">académicos</span></h2>
-      <p style="margin-top:0.9rem;font-size:1rem;opacity:0.75;max-width:60ch;margin-left:auto;margin-right:auto;">
-        Trabajos con resultados medibles, desarrollados durante la formación.
-      </p>
-    </header>
-
-    <div class="dif-grid">
       <div class="dif-row dif-row--2">
         <article class="dif-card dif-card--deep reveal">
           <div class="dif-card__head">
@@ -145,7 +179,7 @@
           </div>
         </article>
 
-        <article class="dif-card dif-card--cream reveal">
+        <article class="dif-card dif-card--lightblue reveal">
           <div class="dif-card__head">
             <span class="dif-card__eyebrow">06 · Instituto de Yamabal · 2025</span>
             <h3 class="dif-card__title">Sistema de Gestión Financiera y Académica</h3>
@@ -164,7 +198,7 @@
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">¿Te interesa alguno de <em>estos proyectos</em>?</h2>
+        <h2 class="final-cta__title">¿Te interesa alguno de <span class="univo-pill univo-pill--white">estos proyectos</span>?</h2>
         <p class="final-cta__text">Disponible para colaboración, aprendizaje o conversación sobre cualquiera de ellos.</p>
         <a class="btn-big btn-big--light" href="contacto.html">
           <span class="btn-big__label">
