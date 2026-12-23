@@ -5,9 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Filosofía · Alex Workspace</title>
 <meta name="description" content="Esencia, filosofía, misión, visión, propósito, valores, arquetipos y manifiesto de Alexander." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23143F59'/%3E%3Ctext x='50' y='52' font-family='Inter, sans-serif' font-size='62' font-weight='800' fill='%23F29A2E' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
 <script src="layout.js"></script>
+<style>
+  /* Ajustes locales @univo (coherentes con las demás páginas, sin invadir styles.css) */
+  .univo-pill {
+    display: inline-block;
+    padding: 0.08em 0.36em 0.14em;
+    margin: 0 0.06em;
+    border-radius: 0.28em;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.05;
+    vertical-align: baseline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .univo-pill--white { background: #FFFFFF; color: #06315D; box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16); }
+  .univo-pill--navy  { background: #06315D; color: #FFFFFF; box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18); }
+  .univo-pill--aqua  { background: #0D9B9A; color: #FFFFFF; box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22); }
+  .univo-pill--gold  { background: #F6B715; color: #06315D; box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22); }
+
+  .page-portada { position: relative; overflow: hidden; }
+  .page-portada__ribbon {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 82px;
+    z-index: 3;
+    pointer-events: none;
+  }
+</style>
 </head>
 <body>
 
@@ -15,7 +46,7 @@
   <div class="loader__inner">
     <svg class="loader__mark" viewBox="0 0 48 48" fill="none">
       <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.6"/>
-      <text x="24" y="31" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+      <text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
     </svg>
     <div class="loader__bar"><div class="loader__bar-fill"></div></div>
   </div>
@@ -40,11 +71,33 @@
     <div class="page-portada__overlay" aria-hidden="true"></div>
     <div class="page-portada__contenido">
       <span class="page-portada__tag">Filosofía</span>
-      <h1 class="page-portada__titulo">Construir <em>deliberadamente</em></h1>
+      <h1 class="page-portada__titulo">Construir <span class="univo-pill univo-pill--gold">deliberadamente</span></h1>
       <p class="page-portada__lead">
         No quiero que las cosas simplemente me ocurran. Quiero comprenderlas, cuestionarlas y diseñarlas. Esta página reúne lo que sostiene esa idea.
       </p>
     </div>
+
+    <!-- Patrón de ondas agua propio de "filosofia": arco radial con lazo central y acento dorado -->
+    <svg class="page-portada__ribbon" viewBox="0 0 1440 82" preserveAspectRatio="none" aria-hidden="true">
+      <path
+        d="M 20 68 Q 360 12 690 54 C 722 58, 738 22, 718 20 C 698 18, 704 68, 760 56 Q 1090 12 1420 64"
+        fill="none"
+        stroke="#0D9B9A"
+        stroke-width="6.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        vector-effect="non-scaling-stroke"
+      />
+      <path
+        d="M 520 72 Q 720 62 920 72"
+        fill="none"
+        stroke="#F6B715"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        opacity="0.65"
+        vector-effect="non-scaling-stroke"
+      />
+    </svg>
   </div>
 
   <div class="rblock" id="esencia" style="margin-top:1.25rem;">
@@ -52,7 +105,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;">01 · Esencia</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Persona + conocimiento + <em>estrategia + creación</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Persona + conocimiento + <span class="univo-pill univo-pill--navy">estrategia + creación</span></h2>
           <p class="rblock__text">
             No soy solamente estudiante. No soy solamente alguien que hace proyectos. No soy solamente alguien a quien le interesan las personas y las organizaciones. Lo que da forma a esta identidad es cómo se conectan esas cosas entre sí.
           </p>
@@ -84,7 +137,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;color:var(--yellow);">02 · Filosofía</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">No quiero que las cosas ocurran. Quiero <em>diseñarlas</em>.</h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">No quiero que las cosas ocurran. Quiero <span class="univo-pill univo-pill--gold">diseñarlas</span>.</h2>
           <p class="rblock__text" style="font-size:1.02rem;opacity:0.9;">
             Construir deliberadamente no significa tenerlo todo bajo control. Significa no reaccionar a ciegas. Significa entender antes de decidir, decidir con criterio y ejecutar sabiendo por qué se hace lo que se hace.
           </p>
@@ -107,7 +160,7 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Principios detrás de esa <span class="circled">filosofía</span></h2>
+      <h2 class="dif-title">Principios detrás de esa <span class="univo-pill univo-pill--aqua">filosofía</span></h2>
     </header>
 
     <div class="dif-grid">
@@ -190,7 +243,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;">03 · Misión</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Aprender, crear y <em>liderar</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Aprender, crear y <span class="univo-pill univo-pill--navy">liderar</span></h2>
           <p class="rblock__text" style="font-size:1.05rem;opacity:1;font-weight:600;">
             Desarrollar capacidades en las áreas que hoy me interesan —las personas, las organizaciones, la estrategia, la comunicación, la creación de proyectos— y convertirlas en algo útil mientras todavía estoy aprendiendo.
           </p>
@@ -216,7 +269,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;color:var(--yellow);">04 · Visión</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Hacia dónde <em>voy</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Hacia dónde <span class="univo-pill univo-pill--gold">voy</span></h2>
           <p class="rblock__text" style="font-size:1.02rem;opacity:0.92;">
             Desarrollar una trayectoria multidisciplinaria donde el conocimiento, las personas, la estrategia y la creación puedan encontrarse. Una vida profesional activa, independiente, con espacio para pensar, diseñar y ejecutar.
           </p>
@@ -242,7 +295,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.7;color:var(--yellow);">05 · Propósito</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Convertir potencial en <em>posibilidad</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Convertir potencial en <span class="univo-pill univo-pill--gold">posibilidad</span></h2>
           <p class="rblock__text" style="font-size:1.05rem;opacity:1;">
             Usar lo que aprendo y lo que construyo para abrir oportunidades —para mí y para otras personas. Especialmente para quienes están empezando, eligiendo un camino o buscando su lugar.
           </p>
@@ -262,7 +315,7 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Ocho valores que <span class="circled">sostienen</span> la marca</h2>
+      <h2 class="dif-title">Ocho valores que <span class="univo-pill univo-pill--aqua">sostienen</span> la marca</h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.7;max-width:60ch;margin-left:auto;margin-right:auto;">
         Funcionan como criterios de decisión. No son palabras decorativas.
       </p>
@@ -372,7 +425,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;">06 · Posicionamiento</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Explorar una <em>intersección</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Explorar una <span class="univo-pill univo-pill--navy">intersección</span></h2>
           <p class="rblock__text">
             La Psicología dejó de ser una posibilidad y se convirtió en el punto de partida. El siguiente tramo de mi formación empieza ahí: estudiar el comportamiento humano desde una base formal, con el mismo criterio con el que hasta ahora he ido construyendo lo demás.
           </p>
@@ -401,7 +454,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.65;">07 · Diferenciador</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Conectar <em>disciplinas</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Conectar <span class="univo-pill univo-pill--navy">disciplinas</span></h2>
           <p class="rblock__text">
             Mi formación todavía está en proceso, pero mi forma de trabajar ya tiene una característica: tiendo a conectar áreas que suelen estudiarse por separado.
           </p>
@@ -428,7 +481,7 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Personalidad y <span class="circled">arquetipos</span></h2>
+      <h2 class="dif-title">Personalidad y <span class="univo-pill univo-pill--gold">arquetipos</span></h2>
       <p style="margin-top:0.9rem;font-size:1rem;opacity:0.7;max-width:62ch;margin-left:auto;margin-right:auto;">
         Tres formas de aproximarme a lo que hago. No son etiquetas: son maneras de trabajar.
       </p>
@@ -493,7 +546,7 @@
       <div class="rblock__grid">
         <div>
           <span style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;opacity:0.7;color:var(--yellow);">08 · Promesa</span>
-          <h2 class="rblock__title" style="margin-top:0.6rem;">Ideas con estructura. <em>Conocimiento con propósito.</em></h2>
+          <h2 class="rblock__title" style="margin-top:0.6rem;">Ideas con estructura. <span class="univo-pill univo-pill--gold">Conocimiento con propósito.</span></h2>
           <p class="rblock__text" style="font-size:1.02rem;opacity:0.95;">
             Pensar antes de ejecutar. Comprender antes de proponer. Estructurar antes de publicar. Esa es la forma de trabajar que quiero que acompañe cada cosa que haga aquí.
           </p>
@@ -513,7 +566,7 @@
 
   <section class="section" id="manifiesto" style="padding-bottom:0;">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Mani<em>fiesto</em></h2>
+      <h2 class="dif-title">Mani<span class="univo-pill univo-pill--aqua">fiesto</span></h2>
     </header>
 
     <div class="rblock">
@@ -576,7 +629,7 @@
   <section class="section section--tight">
     <div class="head head--center">
       <span class="head__num">09 · Núcleo de marca</span>
-      <h2 class="head__title">Todo en una <em>página</em></h2>
+      <h2 class="head__title">Todo en una <span class="univo-pill univo-pill--navy">página</span></h2>
       <p class="head__lead">El resumen más limpio posible de lo que sostiene esta identidad.</p>
     </div>
 
@@ -653,7 +706,7 @@
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">Si algo de esto <em>resuena</em>, hablemos</h2>
+        <h2 class="final-cta__title">Si algo de esto <span class="univo-pill univo-pill--white">resuena</span>, hablemos</h2>
         <p class="final-cta__text">Si te interesa alguna de las ideas de esta página —o simplemente quieres conversar sobre algo de lo que estoy pensando— puedes escribirme.</p>
         <a class="btn-big btn-big--light" href="contacto.html">
           <span class="btn-big__label">
