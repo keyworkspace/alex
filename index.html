@@ -4,60 +4,83 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Alex Workspace</title>
-<meta name="description" content="Alex Workspace. Espacio personal de Alexander Hernández, estudiante de Psicología." />
+<meta name="description" content="Alex Workspace. Alexander Hernández, estudiante de Psicología." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2306315D'/%3E%3Ctext x='50' y='52' font-family='Plus Jakarta Sans, sans-serif' font-size='62' font-weight='800' fill='%23F6B715' text-anchor='middle' dominant-baseline='middle'%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
 <script src="layout.js"></script>
 <style>
-  /* Ajustes locales @univo para index.html */
+  /* Ajustes locales @univo para index.html (sin invadir styles.css) */
   .hero__badge-phrase {
     display: inline-flex;
     align-items: center;
-    padding: 0.34rem 0.9rem;
+    padding: 0.42rem 1.05rem;
     border-radius: 10px;
     background: #FFFFFF;
     color: #06315D;
     font-family: var(--display);
     font-weight: 700;
-    font-size: clamp(0.95rem, 1.45vw, 1.18rem);
+    font-size: clamp(0.95rem, 1.4vw, 1.15rem);
     letter-spacing: -0.02em;
-    line-height: 1.2;
+    line-height: 1.25;
     box-shadow: 0 8px 24px rgba(4, 34, 64, 0.22);
     margin-bottom: 1.35rem;
+    max-width: 100%;
   }
 
-  .univo-pill-tag {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.16rem 0.62rem;
-    border-radius: 8px;
-    background: #FFFFFF;
-    color: #06315D;
+  /* Pill / botón tipográfico adaptable con buen padding para que ningún glifo (p. ej. "y") se salga */
+  .univo-pill {
+    display: inline-block;
+    padding: 0.08em 0.36em 0.14em;
+    margin: 0 0.06em;
+    border-radius: 0.28em;
     font-style: normal;
     font-weight: 700;
-    box-shadow: 0 4px 14px rgba(6, 49, 93, 0.12);
+    line-height: 1.05;
     vertical-align: baseline;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
   }
 
-  .univo-pill-tag--navy {
+  /* Variantes discretas según el fondo de cada bloque */
+  .univo-pill--white {
+    background: #FFFFFF;
+    color: #06315D;
+    box-shadow: 0 6px 18px rgba(4, 34, 64, 0.16);
+  }
+
+  .univo-pill--navy {
     background: #06315D;
     color: #FFFFFF;
-    box-shadow: 0 4px 14px rgba(4, 34, 64, 0.18);
+    box-shadow: 0 6px 18px rgba(6, 49, 93, 0.18);
   }
 
-  .hero__ribbon-wrap {
+  .univo-pill--aqua {
+    background: #0D9B9A;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(13, 155, 154, 0.22);
+  }
+
+  .univo-pill--gold {
+    background: #F6B715;
+    color: #06315D;
+    box-shadow: 0 6px 18px rgba(246, 183, 21, 0.22);
+  }
+
+  /* Onda agua integrada dentro del hero, sin desbordarse */
+  .hero {
     position: relative;
-    max-width: var(--max);
-    margin: -1.1rem auto 0;
-    padding: 0 var(--gutter);
-    z-index: 3;
-    pointer-events: none;
+    overflow: hidden;
   }
 
   .hero__ribbon-svg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
     width: 100%;
-    height: auto;
-    overflow: visible;
+    height: 92px;
+    z-index: 3;
+    pointer-events: none;
   }
 </style>
 </head>
@@ -147,7 +170,6 @@
         </div>
 
         <div class="hero__content">
-          <span class="hero__tag">Espacio personal</span>
           <h1 class="hero__title">Alexander <em>Hernández</em></h1>
           <p class="hero__badge-phrase">El estudio es el camino a la verdad</p>
           <p class="hero__lead">
@@ -168,26 +190,26 @@
 
       </div>
     </div>
-  </div>
 
-  <!-- Onda agua con lazo característico estilo UNIVO Store -->
-  <div class="hero__ribbon-wrap" aria-hidden="true">
-    <svg class="hero__ribbon-svg" viewBox="0 0 1280 120" fill="none">
+    <!-- Onda agua con lazo contenida dentro del borde inferior del hero -->
+    <svg class="hero__ribbon-svg" viewBox="0 0 1440 92" preserveAspectRatio="none" aria-hidden="true">
       <path
-        d="M -20 82 C 180 76, 310 105, 455 86 C 535 76, 560 12, 505 12 C 455 12, 465 92, 565 94 C 740 98, 980 54, 1300 72"
+        d="M 40 68 C 230 64, 370 80, 525 66 C 595 59, 622 14, 578 14 C 538 14, 548 74, 635 74 C 815 74, 1110 56, 1400 66"
+        fill="none"
         stroke="#0D9B9A"
-        stroke-width="11"
+        stroke-width="8"
         stroke-linecap="round"
         stroke-linejoin="round"
+        vector-effect="non-scaling-stroke"
       />
     </svg>
   </div>
 
-  <div class="rblock" style="margin-top:0.25rem;">
+  <div class="rblock" style="margin-top:1.25rem;">
     <div class="rblock__inner rblock--lightblue reveal">
       <div class="rblock__grid">
         <div>
-          <h2 class="rblock__title">Quién <span class="univo-pill-tag univo-pill-tag--navy">soy</span></h2>
+          <h2 class="rblock__title">Quién <span class="univo-pill univo-pill--navy">soy</span></h2>
           <p class="rblock__text">
             Estudiante salvadoreño de Psicología con interés en el comportamiento humano, la salud mental y el desarrollo organizacional.
           </p>
@@ -218,7 +240,7 @@
     <div class="rblock__inner rblock--dark reveal">
       <div class="rblock__grid">
         <div>
-          <h2 class="rblock__title">Proyectos y <span class="univo-pill-tag">archivo</span></h2>
+          <h2 class="rblock__title">Proyectos y <span class="univo-pill univo-pill--aqua">archivo</span></h2>
           <p class="rblock__text">
             Bitácora académica, lecturas, notas de investigación y proyectos personales en desarrollo.
           </p>
@@ -243,7 +265,7 @@
 
   <section class="dif-section">
     <header class="dif-head reveal">
-      <h2 class="dif-title">Formación y <span class="univo-pill-tag univo-pill-tag--navy">certificaciones</span></h2>
+      <h2 class="dif-title">Formación y <span class="univo-pill univo-pill--gold">certificaciones</span></h2>
     </header>
 
     <div class="dif-grid">
@@ -282,13 +304,13 @@
   </section>
 
   <div class="big-headings">
-    <h2 class="big-heading reveal">Construir cada día, <span class="univo-pill-tag univo-pill-tag--navy">con criterio</span></h2>
+    <h2 class="big-heading reveal">Construir cada día, <em>aunque sea un poco</em></h2>
   </div>
 
   <section class="final-cta">
     <div class="final-cta__inner">
       <div class="final-cta__block reveal">
-        <h2 class="final-cta__title">Si algo de aquí <span class="univo-pill-tag">resuena</span>, hablemos</h2>
+        <h2 class="final-cta__title">Si algo de aquí <span class="univo-pill univo-pill--white">resuena</span>, hablemos</h2>
         <p class="final-cta__text">Disponible para espacios académicos, lecturas compartidas, prácticas y colaboración.</p>
         <a class="btn-big btn-big--light" href="contacto.html">
           <span class="btn-big__label">
