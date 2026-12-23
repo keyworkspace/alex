@@ -1,6 +1,6 @@
 /* ==========================================================================
    LAYOUT · Header + Footer · Alex Workspace
-   v7 · 2026
+   v8 · 2026
    - Eliminada Unidad de Orientación Vocacional (menú, rutas)
    - Eliminado enlace a Heliot Media (roto)
    - Eliminada la IIFE duplicada (v3)
@@ -55,7 +55,7 @@
   ];
 
   var SYMBOLS = `
-    <symbol id="al-mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="24" y="31" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text></symbol>
+    <symbol id="al-mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="24" y="31" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="800" fill="currentColor" text-anchor="middle">A</text></symbol>
     <symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 012-2h12a2 2 0 012 2v14"/><path d="M8 7h8M8 11h8M8 15h5"/></symbol>
     <symbol id="ic-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 21v-1a6 6 0 016-6h0a6 6 0 016 6v1"/><circle cx="17" cy="9" r="2"/><path d="M15 21v-1a5 5 0 015-5h0a5 5 0 013 4"/></symbol>
     <symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/><circle cx="12" cy="12" r="2.5"/></symbol>
@@ -133,7 +133,7 @@
         '<div class="footer__col footer__col--brand"><div class="footer__brand"><svg class="footer__brand-mark" aria-hidden="true"><use href="#al-mark"/></svg><span class="footer__brand-name">Alex Workspace</span></div><p class="footer__desc">Espacio personal entre las personas, las organizaciones y las ideas.</p></div>' +
         '<div class="footer__col"><h4>Navegación</h4><ul><li><a href="' + b + 'index.html">Inicio</a></li><li><a href="' + b + 'sobre-mi.html">Sobre mí</a></li><li><a href="' + b + 'formacion.html">Formación</a></li><li><a href="' + b + 'proyectos.html">Proyectos</a></li><li><a href="' + b + 'unidades.html">Unidades</a></li></ul></div>' +
         '<div class="footer__col"><h4>Más</h4><ul><li><a href="' + b + 'filosofia.html">Filosofía</a></li><li><a href="' + b + 'contacto.html">Contacto</a></li><li><a href="' + b + 'transparencia.html">Transparencia</a></li></ul></div>' +
-        '<div class="footer__col"><h4>Proyectos</h4><ul><li><a href="https://keyworkspace.github.io/windsor/" target="_blank" rel="noopener">Windsor</a></li><li><a href="https://the-newkey.blogspot.com/" target="_blank" rel="noopener">The New Key</a></li></ul></div>' +
+        '<div class="footer__col"><h4>Proyectos</h4><ul><li><a href="' + b + 'proyectos.html">Ver proyectos</a></li><li><a href="' + b + 'unidad-de-emprendimiento/">Emprendimiento</a></li></ul></div>' +
       '</div>' +
       '<div class="footer__seal"><span class="footer__signature">No venimos a repetir, venimos a innovar.</span></div>' +
       '<div class="footer__socials-wrap"><div class="footer__socials">' +
@@ -173,5 +173,5 @@
     renderAll();
   }
   window.addEventListener('load', renderAll);
-  console.log('[aw-layout] v7 cargado');
+  console.log('[aw-layout] v8 cargado');
 })();
