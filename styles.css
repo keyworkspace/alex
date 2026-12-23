@@ -1,5 +1,5 @@
 /* ==========================================================================
-   FUENTES · Sistema tipográfico (@univo)
+   FUENTES · Sistema tipográfico UNIVO (@univo)
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
@@ -11,19 +11,19 @@
    Paleta inspirada en UNIVO
    ========================================================================== */
 :root {
-  /* === Paleta @univo (sin rojo) === */
+  /* === Paleta @univo (jerarquía limpia, sin rojo) === */
   --navy:         #06315D;
   --navy-deep:    #042240;
-  --navy-mid:     #14487A;
+  --navy-mid:     #0E4276;
   --navy-soft:    #C7D5E2;
   --teal:         #0D9B9A;
   --teal-mid:     #097E7D;
-  --teal-soft:    #D6EFEF;
+  --teal-soft:    #E3F3F2;
   --cyan:         #00C7C2;
   --gold:         #F6B715;
-  --gold-soft:    #FCE8A6;
+  --gold-soft:    #FFF3CC;
   --orange:       #F6B715;
-  --orange-soft:  #FCE8A6;
+  --orange-soft:  #FFF3CC;
   --gray-light:   #E6E5E3;
 
   /* === Mapeo semántico (mantiene nomenclatura del sitio) === */
@@ -38,16 +38,16 @@
   --yellow-soft:  var(--gold-soft);
 
   --lightblue:    var(--teal-soft);
-  --lightblue-2:  #E4F5F4;
+  --lightblue-2:  #EEF7F7;
 
   --green:        var(--teal);
   --green-soft:   var(--teal-soft);
 
   /* === Neutros === */
   --ink:          #06315D;
-  --ink-soft:     #3B5A78;
+  --ink-soft:     #3F5C78;
   --paper:        #FFFFFF;
-  --paper-warm:   #E6E5E3;
+  --paper-warm:   #F3F2F0;
   --gray:         #E6E5E3;
   --line:         #D5DCE2;
 
@@ -179,7 +179,7 @@ ul, ol { list-style: none; }
   z-index: -1; pointer-events: none; will-change: transform;
 }
 .btn-big:hover::before { transform: translate(-50%, 60%) scale(2.6); }
-.btn-big:hover { color: #fff; }
+.btn-big:hover { color: var(--navy); }
 .btn-big__label { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 0.75rem; }
 .btn-big__arrow {
   position: relative; z-index: 1; display: inline-block;
@@ -188,10 +188,10 @@ ul, ol { list-style: none; }
 .btn-big:hover .btn-big__arrow { transform: translateX(5px); }
 .btn-big--light { background: white; color: var(--navy); }
 .btn-big--light::before { background: var(--orange); }
-.btn-big--light:hover { color: #fff; }
+.btn-big--light:hover { color: var(--navy); }
 .btn-big--purple { background: var(--navy); color: white; }
 .btn-big--purple::before { background: var(--orange); }
-.btn-big--purple:hover { color: #fff; }
+.btn-big--purple:hover { color: var(--navy); }
 
 .cta-circle {
   position: relative;
@@ -305,7 +305,7 @@ ul, ol { list-style: none; }
 .dif-card--purple .dif-cta::before,
 .dif-card--deep .dif-cta::before { background: var(--orange); }
 .dif-card--purple .dif-cta:hover,
-.dif-card--deep .dif-cta:hover { color: #fff; }
+.dif-card--deep .dif-cta:hover { color: var(--navy); }
 
 /* ==========================================================================
    SITE HEADER
@@ -660,7 +660,7 @@ main { display: block; }
   position: absolute;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.55;
+  opacity: 0.22;
 }
 .hero::before {
   top: -80px; right: -120px;
@@ -679,7 +679,7 @@ main { display: block; }
   border-bottom-color: transparent;
   border-right-color: transparent;
   transform: rotate(-20deg);
-  opacity: 0.35;
+  opacity: 0.14;
 }
 @media (max-width: 900px) {
   .hero::before,
@@ -723,12 +723,12 @@ main { display: block; }
 .hero__tile--circle { border-radius: 50%; }
 .hero__tile--square { border-radius: 24px; }
 .hero__tile--pill { border-radius: 100px; }
-.hero__tile--h1 { height: 190px; background: var(--gold); color: #fff; }
-.hero__tile--h2 { height: 260px; background: var(--orange); color: var(--navy); }
+.hero__tile--h1 { height: 190px; background: var(--gold); color: var(--navy); }
+.hero__tile--h2 { height: 260px; background: var(--navy-mid); color: #fff; }
 .hero__tile--h3 { height: 220px; background: var(--teal); color: #fff; }
-.hero__tile--h4 { height: 280px; background: var(--gold); color: #fff; }
-.hero__tile--h5 { height: 210px; background: var(--orange); color: var(--navy); }
-.hero__tile--h6 { height: 240px; background: var(--teal); color: #fff; }
+.hero__tile--h4 { height: 280px; background: #FFFFFF; color: var(--navy); }
+.hero__tile--h5 { height: 210px; background: var(--gold); color: var(--navy); }
+.hero__tile--h6 { height: 240px; background: var(--teal-mid); color: #fff; }
 .hero__tile--h7 { height: 260px; background: var(--navy-mid); color: #fff; }
 .hero__tile--h8 { height: 210px; background: var(--teal-soft); color: var(--navy); }
 
@@ -834,7 +834,7 @@ main { display: block; }
 .rblock--dark .rblock__inner,
 .rblock__inner.rblock--dark { background: var(--navy-deep); color: white; }
 .rblock--papaya .rblock__inner,
-.rblock__inner.rblock--papaya { background: var(--gold); color: #fff; }
+.rblock__inner.rblock--papaya { background: var(--gold); color: var(--navy); }
 .rblock--yellow .rblock__inner,
 .rblock__inner.rblock--yellow { background: var(--orange); color: var(--navy); }
 .rblock--purple .rblock__inner,
@@ -863,7 +863,7 @@ main { display: block; }
 }
 .rblock--dark .rblock__title em,
 .rblock--purple .rblock__title em { color: var(--orange); }
-.rblock--papaya .rblock__title em { color: #fff; }
+.rblock--papaya .rblock__title em { color: var(--navy-deep); }
 
 .rblock__text {
   font-family: var(--ui);
@@ -940,7 +940,7 @@ main { display: block; }
   transition: transform 400ms var(--fill-ease);
 }
 .dif-card:hover { transform: translateY(-5px); }
-.dif-card--papaya { background: var(--gold); color: #fff; }
+.dif-card--papaya { background: var(--gold); color: var(--navy); }
 .dif-card--purple { background: var(--navy); color: white; }
 .dif-card--yellow { background: var(--orange); color: var(--navy); }
 .dif-card--lightblue { background: var(--teal-soft); color: var(--navy); }
@@ -1145,8 +1145,8 @@ main { display: block; }
   content: '';
   position: absolute; inset: 0;
   background:
-    radial-gradient(50% 50% at 15% 15%, rgba(13,155,154,0.28), transparent 70%),
-    radial-gradient(50% 50% at 85% 85%, rgba(246,183,21,0.22), transparent 70%);
+    radial-gradient(50% 50% at 15% 15%, rgba(13,155,154,0.16), transparent 70%),
+    radial-gradient(50% 50% at 85% 85%, rgba(0,199,194,0.10), transparent 70%);
 }
 .final-cta__title {
   position: relative;
@@ -1185,7 +1185,7 @@ main { display: block; }
 }
 .page-hero__inner--purple { background: var(--navy); }
 .page-hero__inner--deep { background: var(--navy-deep); }
-.page-hero__inner--papaya { background: var(--gold); color: #fff; }
+.page-hero__inner--papaya { background: var(--gold); color: var(--navy); }
 .page-hero__inner--yellow { background: var(--orange); color: var(--navy); }
 .page-hero__inner--lightblue { background: var(--teal-soft); color: var(--navy); }
 .page-hero__inner--cream { background: var(--paper-warm); color: var(--navy); }
@@ -1238,7 +1238,7 @@ main { display: block; }
   font-weight: 700;
   color: var(--orange);
 }
-.page-hero__inner--papaya .page-hero__title em { color: #fff; }
+.page-hero__inner--papaya .page-hero__title em { color: var(--navy-deep); }
 .page-hero__inner--yellow .page-hero__title em { color: var(--navy); }
 .page-hero__inner--lightblue .page-hero__title em,
 .page-hero__inner--cream .page-hero__title em { color: var(--teal); }
@@ -1277,7 +1277,7 @@ main { display: block; }
 }
 .contact-card:hover { transform: translateY(-5px); }
 .contact-card--purple { background: var(--navy); color: white; }
-.contact-card--papaya { background: var(--gold); color: #fff; }
+.contact-card--papaya { background: var(--gold); color: var(--navy); }
 .contact-card--lightblue { background: var(--teal-soft); color: var(--navy); }
 .contact-card--cream { background: var(--paper-warm); color: var(--navy); }
 .contact-card__eyebrow {
@@ -1457,8 +1457,8 @@ main { display: block; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 15% 25%, rgba(13,155,154,0.22) 0%, transparent 45%),
-    radial-gradient(circle at 85% 75%, rgba(246,183,21,0.18) 0%, transparent 45%),
+    radial-gradient(circle at 15% 25%, rgba(13,155,154,0.14) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(246,183,21,0.08) 0%, transparent 45%),
     var(--navy-deep);
   z-index: 1;
 }
